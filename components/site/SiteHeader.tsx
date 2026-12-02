@@ -67,7 +67,7 @@ export function SiteHeader() {
             <Link
               href="/"
               aria-label="MISVOR Tech home"
-              className="text-[0.72rem] font-medium tracking-[0.26em] text-[#f6e0a0] uppercase transition hover:text-white sm:text-[0.8rem]"
+              className="text-[0.72rem] font-medium tracking-[0.26em] text-[#e9d8a6] uppercase transition hover:text-white sm:text-[0.8rem]"
             >
               Tech
             </Link>
@@ -85,9 +85,20 @@ export function SiteHeader() {
           ) : (
             <nav className="hidden items-center gap-0.5 lg:flex" aria-label="Main">
               {primaryNav.map((item) => (
-                <div key={item.key} className="relative flex h-16 items-center lg:h-20" onMouseEnter={() => setOpenDesktop(item.key)} onMouseLeave={() => setOpenDesktop(null)}>
+                <div key={item.key} className="relative flex h-16 items-center lg:h-20" onMouseEnter={() => setOpenDesktop(item.key)}
+                  onMouseLeave={() => setOpenDesktop(null)}
+                  onFocus={() => setOpenDesktop(item.key)}
+                  onBlur={(e) => {
+                    if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setOpenDesktop(null);
+                  }}
+                  onKeyDown={(e) => {
+                    if (e.key === "Escape") setOpenDesktop(null);
+                  }}
+                >
                   <Link
                     href={item.href}
+                    aria-haspopup={item.children ? "true" : undefined}
+                    aria-expanded={item.children ? openDesktop === item.key : undefined}
                     className="flex items-center gap-1 whitespace-nowrap px-3 py-2 text-sm font-medium tracking-wide text-[#efe6d0] transition hover:text-brass-hi"
                   >
                     {t(item.key)}

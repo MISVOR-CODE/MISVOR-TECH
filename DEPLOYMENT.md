@@ -1,4 +1,4 @@
-# Deploying OGSP
+# Deploying MISVOR Tech
 
 ## How this is set up
 

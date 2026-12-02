@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 import { HeroVideo } from "@/components/site/HeroVideo";
-import { Shafts } from "@/components/fx/Shafts";
 import { Scene3D } from "@/components/fx/Scene";
 import type { SceneKind } from "@/components/fx/scenes";
 import { media } from "@/lib/media";
@@ -15,8 +14,8 @@ type Props = {
   compact?: boolean;
 };
 
-// The top of every inner page. It slides up under the glass header so the video, the
-// light shafts and the 3D object all show through the menu.
+// The top of every inner page. It slides up under the glass header so the video and the
+// 3D object show through the menu.
 export function PageHero({ eyebrow, title, lead, scene, videos, children, compact }: Props) {
   return (
     <section
@@ -25,7 +24,6 @@ export function PageHero({ eyebrow, title, lead, scene, videos, children, compac
     >
       <HeroVideo clips={videos ?? media.heroVideos.slice(0, 1)} rotate={false} />
       <div className="hero-scrim" />
-      <Shafts />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-night to-transparent" />
 
       {scene && (

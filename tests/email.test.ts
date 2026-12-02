@@ -1,11 +1,12 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-const { batchSend, findMany } = vi.hoisted(() => ({ batchSend: vi.fn(), findMany: vi.fn() }));
+const { batchSend, emailSend, findMany } = vi.hoisted(() => ({ batchSend: vi.fn(), emailSend: vi.fn(), findMany: vi.fn() }));
 
 vi.mock("resend", () => ({
   // Like the real SDK, the constructor throws without an API key.
   Resend: class {
     batch = { send: batchSend };
+    emails = { send: emailSend };
     constructor(key?: string) {
       if (!key) throw new Error("Missing API key.");
     }
@@ -29,6 +30,7 @@ async function loadEmail() {
 
 beforeEach(() => {
   batchSend.mockResolvedValue({ data: {}, error: null });
+  emailSend.mockResolvedValue({ data: {}, error: null });
 });
 
 describe("sendEmailToSubscribers", () => {
@@ -126,5 +128,36 @@ describe("buildEmailHtml", () => {
     expect(html).toContain("&lt;script&gt;alert(1)&lt;/script&gt;");
     expect(html).toContain("a=1&amp;b=&quot;&gt;");
     expect(escapeHtml(`'`)).toBe("&#39;");
+  });
+});
+
+describe("sendContactMessage", () => {
+  const message = { name: "Ana", email: "ana@example.com", message: "Hello, I would like a quote." };
+
+  it("sends to CONTACT_TO_EMAIL when it is set", async () => {
+    vi.stubEnv("RESEND_API_KEY", "re_test");
+    vi.stubEnv("CONTACT_TO_EMAIL", "team@example.com");
+    const { sendContactMessage } = await loadEmail();
+
+    expect(await sendContactMessage(message)).toBe("sent");
+    expect(emailSend.mock.calls.at(-1)?.[0].to).toEqual(["team@example.com"]);
+  });
+
+  // Regression: lib/site.ts promises this fallback, but the code used to answer "not_configured".
+  it("falls back to the public address in lib/site.ts when CONTACT_TO_EMAIL is empty", async () => {
+    vi.stubEnv("RESEND_API_KEY", "re_test");
+    vi.stubEnv("CONTACT_TO_EMAIL", "");
+    const { sendContactMessage } = await loadEmail();
+    const { site } = await import("@/lib/site");
+
+    expect(await sendContactMessage(message)).toBe("sent");
+    expect(emailSend.mock.calls.at(-1)?.[0].to).toEqual([site.email]);
+  });
+
+  it("still reports not_configured without a Resend key", async () => {
+    vi.stubEnv("RESEND_API_KEY", "");
+    const { sendContactMessage } = await loadEmail();
+
+    expect(await sendContactMessage(message)).toBe("not_configured");
   });
 });

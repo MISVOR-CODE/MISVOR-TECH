@@ -1,5 +1,7 @@
 # MISVOR rebrand and multi-page build
 
+- Bug fixes: unknown URLs such as /en/typo now show the branded 404 (new catch-all `app/[locale]/[...rest]/page.tsx`, before they got Next's plain default page). The contact form now falls back to `site.email` when `CONTACT_TO_EMAIL` is empty, as lib/site.ts always said it would (it used to answer "not configured"), with tests. The desktop menu dropdowns now also open with the keyboard (focus) and close with Escape. One lint warning in industry.ts cleaned up, DEPLOYMENT.md title renamed.
+
 - MISVOR AI consultation: the "Talk to MISVOR AI" button now links to the separate `misvor-ai` project (Cloudflare Pages), passing the visitor's language as `?lang=`. The talking robot, its Gemini route and the three r128 dependency live in that project, so this site no longer needs `GEMINI_API_KEY` and keeps the microphone blocked. Set `NEXT_PUBLIC_ROBOT_URL` to its address (`robotHref` in lib/site.ts).
 
 - Robot hands: idle arms are twisted 85 degrees about their length (REST_TWIST in RobotWalker.tsx), so the elbow bends forward and the palm faces the body, including while walking and flying. The waving or pointing arm untwists to 0, palm to the screen. Left-wall wave now uses the right arm.
@@ -74,9 +76,3 @@ See `DEPLOYMENT.md` for how to deploy. This file lists what differs from the ori
 ## Back to misvor.com bar
 
 - Added a slim bar above the header (`components/site/ParentBar.tsx`, used in `app/[locale]/layout.tsx`): a "Back to misvor.com" button on the left and "MISVOR Tech · Software, AI and automation" on the right, the same as MISVOR Build. It scrolls away and the header stays pinned. The right-hand text is hidden on small screens. Texts are in `messages/{en,fr,es}.json` under `parentBar`.
-
-## Gold tone, new logo and icons, light motion
-
-- Gold now follows the supplied logo: shadow #946010, mid #e4ae3c, highlight #fbeaa2 (CSS variables, 3D model materials, buttons, beams). Primary buttons use a metallic gold gradient. 3D metal is brighter (higher env-map intensity and exposure, lower roughness).
-- New logo (`public/icons/misvor-logo-gold.png`, tight crop for the header), new ornament mark (`public/misvor-mark.webp`, used by the loader), and the supplied icon set (`app/icon.png`, `app/icon.svg`, `app/favicon.ico`, `app/apple-icon.png`, `public/icons/icon-*.png`).
-- Motion kept light for phones: entrance reveals (`components/motion/Reveal.tsx`), magnetic buttons (mouse only), scroll progress line, button shine, link underline. No extra parallax or particles, because the hero already runs video and WebGL.

@@ -1,5 +1,6 @@
 import { Resend } from "resend";
 import { prisma } from "@/lib/prisma";
+import { site } from "@/lib/site";
 
 interface EmailPayload {
   subject: string;
@@ -91,11 +92,12 @@ export type ContactPayload = { name: string; email: string; company?: string; to
 
 /**
  * Sends a contact-form message to the team inbox. Returns "not_configured" when no
- * Resend key is set, so the form can tell the visitor honestly that nothing was sent.
+ * Resend key is set (a missing CONTACT_TO_EMAIL falls back to site.email), so the form can tell the visitor honestly that nothing was sent.
  */
 export async function sendContactMessage(payload: ContactPayload): Promise<"sent" | "not_configured" | "failed"> {
   const resend = getClient();
-  const to = process.env.CONTACT_TO_EMAIL;
+  // CONTACT_TO_EMAIL wins. Without it the public address in lib/site.ts receives the message.
+  const to = process.env.CONTACT_TO_EMAIL?.trim() || site.email;
   if (!resend || !to) return "not_configured";
   const rows = [
     ["Name", payload.name],

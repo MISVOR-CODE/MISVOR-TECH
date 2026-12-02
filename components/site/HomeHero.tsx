@@ -1,9 +1,7 @@
 import type { CSSProperties } from "react";
-import { Magnetic } from "@/components/motion/Magnetic";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { HeroVideo } from "@/components/site/HeroVideo";
-import { Shafts } from "@/components/fx/Shafts";
 import { TiltCard } from "@/components/fx/TiltCard";
 import { Scene3D } from "@/components/fx/Scene";
 import { ServiceIcon } from "@/components/site/icons";
@@ -24,7 +22,6 @@ export function HomeHero() {
     <section id="hero-promo" className="surface-night lattice relative -mt-16 flex min-h-[740px] flex-col overflow-hidden sm:min-h-[800px] lg:-mt-20 lg:min-h-[880px]">
       <HeroVideo />
       <div className="hero-scrim" />
-      <Shafts />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-night to-transparent" />
 
       <div className="absolute inset-x-0 top-24 h-[420px] opacity-35 sm:top-20 sm:h-[520px] sm:opacity-60 lg:inset-x-auto lg:right-[2%] lg:top-20 lg:h-[680px] lg:w-[680px] lg:opacity-100">
@@ -46,16 +43,12 @@ export function HomeHero() {
             {t("lead")}
           </p>
           <div className="rise pointer-events-auto mt-8 flex flex-wrap gap-3" style={delay("0.65s")}>
-            <Magnetic>
-              <Link href="/contact" className="btn-brass">
-                {t("primary")}
-              </Link>
-            </Magnetic>
-            <Magnetic>
-              <Link href="/solutions" className="btn-line">
-                {t("secondary")}
-              </Link>
-            </Magnetic>
+            <Link href="/contact" className="btn-brass">
+              {t("primary")}
+            </Link>
+            <Link href="/solutions" className="btn-line">
+              {t("secondary")}
+            </Link>
           </div>
 
           <div className="rise pointer-events-auto mt-12 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:gap-4" style={delay("0.85s")}>

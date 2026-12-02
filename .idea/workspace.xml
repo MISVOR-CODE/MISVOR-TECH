@@ -21,6 +21,7 @@
     <list default="true" id="612e2a9a-6499-424f-ba53-a9e04e9dcea9" name="Changes" comment="adding packages commit">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CHANGES.md" beforeDir="false" afterPath="$PROJECT_DIR$/CHANGES.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DEPLOYMENT.md" beforeDir="false" afterPath="$PROJECT_DIR$/DEPLOYMENT.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/[locale]/founder/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/[locale]/founder/page.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/[locale]/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/[locale]/layout.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/[locale]/pricing/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/[locale]/pricing/page.tsx" afterDir="false" />
@@ -40,20 +41,19 @@
       <change beforePath="$PROJECT_DIR$/components/site/IntroLoader.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/site/IntroLoader.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/site/Logo.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/site/Logo.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/site/NewsSection.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/site/NewsSection.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/site/ParentBar.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/site/ParentBar.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/site/ProcessSteps.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/site/ProcessSteps.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/site/SiteFooter.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/site/SiteFooter.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/site/SiteHeader.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/site/SiteHeader.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/site/WhatsAppButton.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/site/WhatsAppButton.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/content.ts" beforeDir="false" afterPath="$PROJECT_DIR$/lib/content.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/site.ts" beforeDir="false" afterPath="$PROJECT_DIR$/lib/site.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/messages/en.json" beforeDir="false" afterPath="$PROJECT_DIR$/messages/en.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/messages/es.json" beforeDir="false" afterPath="$PROJECT_DIR$/messages/es.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/messages/fr.json" beforeDir="false" afterPath="$PROJECT_DIR$/messages/fr.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/email.ts" beforeDir="false" afterPath="$PROJECT_DIR$/lib/email.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/public/icons/icon-48.png" beforeDir="false" afterPath="$PROJECT_DIR$/public/icons/icon-48.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/public/icons/icon-512.png" beforeDir="false" afterPath="$PROJECT_DIR$/public/icons/icon-512.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/public/icons/icon-96.png" beforeDir="false" afterPath="$PROJECT_DIR$/public/icons/icon-96.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/public/icons/misvor-logo-gold-tight.png" beforeDir="false" afterPath="$PROJECT_DIR$/public/icons/misvor-logo-gold-tight.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/icons/misvor-logo-gold.png" beforeDir="false" afterPath="$PROJECT_DIR$/public/icons/misvor-logo-gold.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/public/misvor-mark.webp" beforeDir="false" afterPath="$PROJECT_DIR$/public/misvor-mark.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/email.test.ts" beforeDir="false" afterPath="$PROJECT_DIR$/tests/email.test.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,7 +61,6 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="169" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="Git.Settings">
@@ -85,23 +84,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.04367241073952" />
-      <entry key="MS500" value="2.0448870020684735" />
-      <entry key="S2" value="3.277456682787341" />
-      <entry key="S5" value="3.684452949207677" />
-      <entry key="S10" value="3.8374169985589566" />
-      <entry key="S30" value="3.9448022387469974" />
-      <entry key="S60" value="4.027097591954643" />
-      <entry key="M2" value="5.316630644634667" />
-      <entry key="M5" value="13.907930659557012" />
-      <entry key="M10" value="27.03042156913181" />
-      <entry key="M15" value="36.8934455176641" />
-      <entry key="M30" value="54.542092593847435" />
-      <entry key="H1" value="69.38184300470962" />
-      <entry key="H2" value="81.33250830131202" />
-      <entry key="H4" value="92.54448058677072" />
-      <entry key="D1" value="115.64502116758823" />
-      <entry key="W1" value="130.14493100081359" />
+      <entry key="MS100" value="1.1920296793049427" />
+      <entry key="MS500" value="2.5029426774619807" />
+      <entry key="S2" value="3.51762487290831" />
+      <entry key="S5" value="4.4306825711884805" />
+      <entry key="S10" value="6.291456223030613" />
+      <entry key="S30" value="9.75410758742592" />
+      <entry key="S60" value="11.244429635978547" />
+      <entry key="M2" value="13.241901473902438" />
+      <entry key="M5" value="22.091058049603742" />
+      <entry key="M10" value="35.329504394090954" />
+      <entry key="M15" value="45.27960714786937" />
+      <entry key="M30" value="63.10397229694615" />
+      <entry key="H1" value="78.10759289974838" />
+      <entry key="H2" value="90.17317628170872" />
+      <entry key="H4" value="101.45441518421116" />
+      <entry key="D1" value="124.62644468036476" />
+      <entry key="W1" value="139.1419578135779" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -123,23 +122,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0000187755372245" />
-      <entry key="MS500" value="2.0003389070221704" />
-      <entry key="S2" value="3.250221736264766" />
-      <entry key="S5" value="3.6712136199822147" />
-      <entry key="S10" value="3.8303464429364755" />
-      <entry key="S30" value="3.9423388987464714" />
-      <entry key="S60" value="4.025829119247729" />
-      <entry key="M2" value="5.315700905921951" />
-      <entry key="M5" value="13.906794415984796" />
-      <entry key="M10" value="27.029399631700855" />
-      <entry key="M15" value="36.89258758167674" />
-      <entry key="M30" value="54.54153406804714" />
-      <entry key="H1" value="69.38151676236008" />
-      <entry key="H2" value="81.3323254682428" />
-      <entry key="H4" value="92.54437793405164" />
-      <entry key="D1" value="115.64499930450499" />
-      <entry key="W1" value="130.1449273831972" />
+      <entry key="MS100" value="1.1179793824868824" />
+      <entry key="MS500" value="2.4397126412019867" />
+      <entry key="S2" value="3.4883194551464234" />
+      <entry key="S5" value="4.413653306028602" />
+      <entry key="S10" value="6.277400357209305" />
+      <entry key="S30" value="9.745938630652534" />
+      <entry key="S60" value="11.239594493549857" />
+      <entry key="M2" value="13.239005722069802" />
+      <entry key="M5" value="22.089105350432394" />
+      <entry key="M10" value="35.32806497686522" />
+      <entry key="M15" value="45.278466956738036" />
+      <entry key="M30" value="63.10326966343867" />
+      <entry key="H1" value="78.1071935495196" />
+      <entry key="H2" value="90.1729565800837" />
+      <entry key="H4" value="101.45429401061766" />
+      <entry key="D1" value="124.62641971627848" />
+      <entry key="W1" value="139.14195375251663" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -229,7 +228,8 @@
       <workItem from="1794857644975" duration="1558000" />
       <workItem from="1795297819282" duration="2064000" />
       <workItem from="1795584782396" duration="1518000" />
-      <workItem from="1795788552693" duration="2929000" />
+      <workItem from="1795788552693" duration="3247000" />
+      <workItem from="1796228841032" duration="958000" />
     </task>
     <task id="LOCAL-00001" summary="second commit">
       <option name="closed" value="true" />

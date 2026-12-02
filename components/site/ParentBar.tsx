@@ -10,7 +10,7 @@ export async function ParentBar() {
       <div className="mx-auto flex h-10 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
         <a
           href={site.mainSite}
-          className="inline-flex items-center gap-2 border border-brass/60 px-3 py-1 font-display text-[0.9rem] text-[#f6e0a0] transition hover:bg-brass/15 hover:text-white"
+          className="inline-flex items-center gap-2 border border-brass/60 px-3 py-1 font-display text-[0.9rem] text-[#e9d8a6] transition hover:bg-brass/15 hover:text-white"
         >
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden>
             <path d="M15 5l-7 7 7 7" strokeLinecap="round" strokeLinejoin="round" />

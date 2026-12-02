@@ -8,10 +8,10 @@ export const media = {
   // the lit-hall background without video.
   // Example: ["/videos/v1.mp4", "/videos/v2.mp4"]
   // Tips: muted H.264 MP4, 1280 to 1920 px wide, under 6 MB each, no audio track needed.
-  heroVideos: [] as string[],
+  heroVideos: ["/videos/v3.mp4", "/videos/v4.mp4", "/videos/v5.mp4", "/videos/v6.mp4", "/videos/v7.mp4", "/videos/v8.mp4", "/videos/v9.mp4"] as string[],
 
   // Optional still shown while the first clip loads, and for visitors who prefer reduced motion.
-  heroPoster: null as string | null,
+  heroPoster: "/images/hero-poster.jpg" as string | null,
 
   // How visible the video is behind the headline (0 to 1). The scrim keeps text readable.
   heroVideoOpacity: 0.62,
