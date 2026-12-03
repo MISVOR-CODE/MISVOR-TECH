@@ -8,6 +8,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
 import { CheckList, SectionTitle } from "@/components/site/Bits";
 import { TiltCard } from "@/components/fx/TiltCard";
+import { pageVideo } from "@/lib/media";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -29,7 +30,7 @@ export default async function PricingPage({ params }: { params: Promise<{ locale
 
   return (
     <>
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} scene="bars" compact />
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} scene="bars" videos={pageVideo("pricing")} compact />
 
       <section className="surface-vellum px-4 py-14 sm:px-6 lg:py-20">
         <div className="mx-auto max-w-7xl">

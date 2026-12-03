@@ -8,6 +8,7 @@ import { ContactForm } from "@/components/site/ContactForm";
 import { ServiceIcon } from "@/components/site/icons";
 import { solutions } from "@/lib/content";
 import { site } from "@/lib/site";
+import { pageVideo } from "@/lib/media";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -34,7 +35,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
 
   return (
     <>
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} scene="stack" compact />
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} scene="stack" videos={pageVideo("contact")} compact />
       <section className="surface-vellum px-4 py-14 sm:px-6 lg:py-20">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-5">
           <div className="lg:col-span-3">

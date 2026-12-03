@@ -10,6 +10,7 @@ import { FeatureShowcase } from "@/components/site/FeatureShowcase";
 import { ProcessSteps } from "@/components/site/ProcessSteps";
 import { StackTicker } from "@/components/site/StackTicker";
 import { CtaBand } from "@/components/site/CtaBand";
+import { pageVideo } from "@/lib/media";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -25,7 +26,7 @@ export default async function SolutionsPage({ params }: { params: Promise<{ loca
 
   return (
     <>
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} scene="neural">
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} scene="neural" videos={pageVideo("solutions")}>
         <Link href="/contact" className="btn-brass">
           {t("cta")}
         </Link>

@@ -11,6 +11,7 @@ import { SectionTitle } from "@/components/site/Bits";
 import { TiltCard } from "@/components/fx/TiltCard";
 import { media } from "@/lib/media";
 import { founderLinks } from "@/lib/site";
+import { pageVideo } from "@/lib/media";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -37,7 +38,7 @@ export default async function FounderPage({ params }: { params: Promise<{ locale
 
   return (
     <>
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} scene="neural" compact />
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} scene="neural" videos={pageVideo("founder")} compact />
 
       <section className="surface-vellum px-4 py-14 sm:px-6 lg:py-24">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-12 lg:items-start">

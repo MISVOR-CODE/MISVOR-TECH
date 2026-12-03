@@ -6,6 +6,7 @@ import { routing } from "@/i18n/routing";
 import { PageHero } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
 import { NewsSection } from "@/components/site/NewsSection";
+import { pageVideo } from "@/lib/media";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -24,7 +25,7 @@ export default async function FaqPage({ params }: { params: Promise<{ locale: st
 
   return (
     <>
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} compact />
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} videos={pageVideo("faqs")} compact />
       <section className="surface-vellum px-4 py-14 sm:px-6 lg:py-20">
         <div className="mx-auto max-w-3xl divide-y divide-brass-deep/30 border-y border-brass-deep/40">
           {items.map((f) => (

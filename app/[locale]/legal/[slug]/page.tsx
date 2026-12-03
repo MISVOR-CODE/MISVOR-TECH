@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { PageHero } from "@/components/site/PageHero";
 import { site } from "@/lib/site";
+import { pageVideo } from "@/lib/media";
 
 export const dynamicParams = false;
 const slugs = ["notice", "privacy", "cookies", "terms"] as const;
@@ -31,7 +32,7 @@ export default async function LegalPage({ params }: { params: Promise<{ locale: 
 
   return (
     <>
-      <PageHero eyebrow={t("eyebrow")} title={t(`${slug}.title`)} lead={t(`${slug}.lead`)} compact />
+      <PageHero eyebrow={t("eyebrow")} title={t(`${slug}.title`)} lead={t(`${slug}.lead`)} videos={pageVideo("legal")} compact />
       <section className="surface-vellum px-4 py-14 sm:px-6 lg:py-20">
         <div className="mx-auto max-w-3xl">
           {sections.map((s) => (

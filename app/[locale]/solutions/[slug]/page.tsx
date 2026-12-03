@@ -11,6 +11,7 @@ import { ServiceIcon } from "@/components/site/icons";
 import { TiltCard } from "@/components/fx/TiltCard";
 import { Shafts } from "@/components/fx/Shafts";
 import { industryByKey, solutionBySlug, solutions } from "@/lib/content";
+import { pageVideo } from "@/lib/media";
 
 export const dynamicParams = false;
 
@@ -41,7 +42,7 @@ export default async function SolutionPage({ params }: { params: Promise<{ local
 
   return (
     <>
-      <PageHero eyebrow={tl("solutionsEyebrow")} title={t(`${s.key}.title`)} lead={t(`${s.key}.lead`)} scene={s.scene}>
+      <PageHero eyebrow={tl("solutionsEyebrow")} title={t(`${s.key}.title`)} lead={t(`${s.key}.lead`)} scene={s.scene} videos={pageVideo(s.key)}>
         <Link href="/contact" className="btn-brass">
           {tl("startProject")}
         </Link>

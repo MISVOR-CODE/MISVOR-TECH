@@ -11,6 +11,7 @@ import { TiltCard } from "@/components/fx/TiltCard";
 import { Shafts } from "@/components/fx/Shafts";
 import { ServiceIcon } from "@/components/site/icons";
 import { industries, industryBySlug, solutionByKey } from "@/lib/content";
+import { pageVideo } from "@/lib/media";
 
 export const dynamicParams = false;
 
@@ -41,7 +42,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ local
 
   return (
     <>
-      <PageHero eyebrow={tl("industriesEyebrow")} title={t(`${ind.key}.title`)} lead={t(`${ind.key}.lead`)} scene={ind.scene}>
+      <PageHero eyebrow={tl("industriesEyebrow")} title={t(`${ind.key}.title`)} lead={t(`${ind.key}.lead`)} scene={ind.scene} videos={pageVideo(ind.key)}>
         <Link href="/contact" className="btn-brass">
           {tl("startProject")}
         </Link>

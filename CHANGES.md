@@ -1,5 +1,9 @@
 # MISVOR rebrand and multi-page build
 
+- New logo: the clean MISVOR logo (emblem and wordmark) replaces the old one in the header and the footer (`public/icons/misvor-logo-v2.png`, a new file name because the site caches images by address for weeks) and in the unused copies `misvor-logo-gold.png` and `misvor-logo-gold-tight.png`. The hand-drawn typographic fallback in `Logo.tsx` is gone. The intro loader keeps its original emblem and typed MISVOR word, now served from `public/misvor-emblem.webp`, so `public/misvor-mark.webp` is unused and can be deleted. Every favicon, the Apple icon, the web app icons and `app/icon.svg` show the emblem on the site navy (#08121f) instead of grey.
+
+- Page videos: every page hero now has its own clip, chosen in one place (`pageVideos` in `lib/media.ts`), and each clip has a matching loading still in `public/images/posters/`. The home hero still rotates through all clips.
+
 - Typography: the whole site now uses Playfair Display 600 for headings and display titles (Bodoni Moda and the hero-only Tinos are gone), with Jost kept for body text. Big titles were scaled down a notch because Playfair is wider. The 3D canvas labels now use the same face through the `displayFont` helper in `components/fx/kit.ts`, and the hero eyebrow keeps its letter spacing again.
 
 - Bug fixes: unknown URLs such as /en/typo now show the branded 404 (new catch-all `app/[locale]/[...rest]/page.tsx`, before they got Next's plain default page). The contact form now falls back to `site.email` when `CONTACT_TO_EMAIL` is empty, as lib/site.ts always said it would (it used to answer "not configured"), with tests. The desktop menu dropdowns now also open with the keyboard (focus) and close with Escape. One lint warning in industry.ts cleaned up, DEPLOYMENT.md title renamed.

@@ -10,6 +10,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { Pic } from "@/components/site/Pic";
 import { getArticlesPage } from "@/lib/articles";
 import { media } from "@/lib/media";
+import { pageVideo } from "@/lib/media";
 
 export const revalidate = 60;
 const DATE_FNS_LOCALES = { en: enUS, es, fr };
@@ -31,7 +32,7 @@ export default async function BlogPage({ params, searchParams }: { params: Promi
 
   return (
     <>
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} compact />
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} videos={pageVideo("blog")} compact />
       <section className="surface-vellum-deep px-4 py-14 sm:px-6 lg:py-20">
         <div className="mx-auto max-w-7xl">
           {items.length === 0 ? (

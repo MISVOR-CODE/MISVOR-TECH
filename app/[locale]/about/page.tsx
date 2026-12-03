@@ -10,6 +10,7 @@ import { ProcessSteps } from "@/components/site/ProcessSteps";
 import { SectionTitle } from "@/components/site/Bits";
 import { TiltCard } from "@/components/fx/TiltCard";
 import { cities } from "@/lib/site";
+import { pageVideo } from "@/lib/media";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -28,7 +29,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
 
   return (
     <>
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} scene="globe" />
+      <PageHero eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} scene="globe" videos={pageVideo("about")} />
 
       <section className="surface-vellum px-4 py-14 sm:px-6 lg:py-20">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-5">

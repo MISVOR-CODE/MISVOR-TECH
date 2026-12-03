@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { media } from "@/lib/media";
+import { media, posterFor } from "@/lib/media";
 
 type Props = {
   /** Clip paths. Defaults to media.heroVideos. */
@@ -97,15 +97,17 @@ export function HeroVideo({ clips = media.heroVideos, opacity = media.heroVideoO
     };
   }, [key, rotate, clipSeconds]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (!list.length && !media.heroPoster) return null;
+  // The still that matches the first clip, so the loading frame is the video's own opening.
+  const poster = media.heroPoster ? (list[0] ? posterFor(list[0]) : media.heroPoster) : null;
+  if (!list.length && !poster) return null;
 
   const videoProps = { muted: true, playsInline: true, preload: "auto", tabIndex: -1, className: "absolute inset-0 h-full w-full object-cover" } as const;
   const layer = (visible: boolean) => ({ opacity: visible ? opacity : 0, transition: `opacity ${FADE_MS}ms ease-in-out` });
 
   return (
     <div ref={box} className="pointer-events-none absolute inset-0" aria-hidden>
-      {media.heroPoster && (
-        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url(${media.heroPoster})`, opacity: still || !ready ? opacity : 0, transition: `opacity ${FADE_MS}ms ease` }} />
+      {poster && (
+        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url(${poster})`, opacity: still || !ready ? opacity : 0, transition: `opacity ${FADE_MS}ms ease` }} />
       )}
       {list.length > 0 && !still && (
         <>
