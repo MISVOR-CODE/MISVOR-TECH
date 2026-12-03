@@ -37,15 +37,15 @@ export function PageHero({ eyebrow, title, lead, scene, videos, children, compac
           compact ? "min-h-[340px] lg:min-h-[400px]" : "min-h-[440px] lg:min-h-[520px]"
         }`}
       >
-        <div className="pointer-events-auto max-w-2xl">
-          <p className="eyebrow rise" style={{ animationDelay: "0.05s" }}>
+        <div className="hero-veil-sm pointer-events-auto max-w-2xl">
+          <p className="eyebrow hero-copy rise" style={{ animationDelay: "0.05s" }}>
             {eyebrow}
           </p>
-          <h1 className="rise mt-5 text-4xl font-medium leading-[1.05] text-[#f6edd6] sm:text-5xl lg:text-6xl" style={{ animationDelay: "0.2s" }}>
+          <h1 className="hero-copy rise mt-5 text-3xl font-medium leading-[1.1] text-[#f6ecd5] sm:text-4xl lg:text-5xl" style={{ animationDelay: "0.2s" }}>
             {title}
           </h1>
           {lead && (
-            <p className="rise mt-5 max-w-xl text-base leading-relaxed text-[#d9ceb4] sm:text-lg" style={{ animationDelay: "0.4s" }}>
+            <p className="hero-copy rise mt-5 max-w-xl leading-relaxed text-[#d9ceb4] text-lg sm:text-xl" style={{ animationDelay: "0.4s" }}>
               {lead}
             </p>
           )}

@@ -161,3 +161,15 @@ export function gearGeometry(teeth: number, depth: number) {
   geo.translate(0, 0, -depth / 2);
   return { geo, rp, rTip };
 }
+
+/**
+ * A canvas font string in the site's display face. next/font gives its fonts generated family
+ * names, so a literal "Playfair Display" would never match. The CSS variable holds the real one.
+ */
+export function displayFont(weight: number, px: number): string {
+  const family =
+    typeof document === "undefined"
+      ? ""
+      : getComputedStyle(document.documentElement).getPropertyValue("--font-playfair").trim();
+  return `${weight} ${px}px ${family ? `${family}, ` : ""}Georgia, serif`;
+}

@@ -84,23 +84,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1920296793049427" />
-      <entry key="MS500" value="2.5029426774619807" />
-      <entry key="S2" value="3.51762487290831" />
-      <entry key="S5" value="4.4306825711884805" />
-      <entry key="S10" value="6.291456223030613" />
-      <entry key="S30" value="9.75410758742592" />
-      <entry key="S60" value="11.244429635978547" />
-      <entry key="M2" value="13.241901473902438" />
-      <entry key="M5" value="22.091058049603742" />
-      <entry key="M10" value="35.329504394090954" />
-      <entry key="M15" value="45.27960714786937" />
-      <entry key="M30" value="63.10397229694615" />
-      <entry key="H1" value="78.10759289974838" />
-      <entry key="H2" value="90.17317628170872" />
-      <entry key="H4" value="101.45441518421116" />
-      <entry key="D1" value="124.62644468036476" />
-      <entry key="W1" value="139.1419578135779" />
+      <entry key="MS100" value="1.269860622836364" />
+      <entry key="MS500" value="3.14947600347043" />
+      <entry key="S2" value="7.704333999261039" />
+      <entry key="S5" value="10.819007736921261" />
+      <entry key="S10" value="13.58671743109278" />
+      <entry key="S30" value="17.957443595539328" />
+      <entry key="S60" value="19.79731017525303" />
+      <entry key="M2" value="21.98748163002029" />
+      <entry key="M5" value="30.936625705269446" />
+      <entry key="M10" value="44.21304021848981" />
+      <entry key="M15" value="54.18230595683199" />
+      <entry key="M30" value="72.03771501890404" />
+      <entry key="H1" value="87.06705405818978" />
+      <entry key="H2" value="99.14992769322635" />
+      <entry key="H4" value="110.44139849626458" />
+      <entry key="D1" value="133.62379866944102" />
+      <entry key="W1" value="148.14153717099515" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -122,23 +122,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.1179793824868824" />
-      <entry key="MS500" value="2.4397126412019867" />
-      <entry key="S2" value="3.4883194551464234" />
-      <entry key="S5" value="4.413653306028602" />
-      <entry key="S10" value="6.277400357209305" />
-      <entry key="S30" value="9.745938630652534" />
-      <entry key="S60" value="11.239594493549857" />
-      <entry key="M2" value="13.239005722069802" />
-      <entry key="M5" value="22.089105350432394" />
-      <entry key="M10" value="35.32806497686522" />
-      <entry key="M15" value="45.278466956738036" />
-      <entry key="M30" value="63.10326966343867" />
-      <entry key="H1" value="78.1071935495196" />
-      <entry key="H2" value="90.1729565800837" />
-      <entry key="H4" value="101.45429401061766" />
-      <entry key="D1" value="124.62641971627848" />
-      <entry key="W1" value="139.14195375251663" />
+      <entry key="MS100" value="1.2185812836396368" />
+      <entry key="MS500" value="3.1184549870065394" />
+      <entry key="S2" value="7.665244669004852" />
+      <entry key="S5" value="10.791172848812584" />
+      <entry key="S10" value="13.565843210544374" />
+      <entry key="S30" value="17.94641489576241" />
+      <entry key="S60" value="19.790912065484182" />
+      <entry key="M2" value="21.983766387781948" />
+      <entry key="M5" value="30.934337284414116" />
+      <entry key="M10" value="44.21143102370974" />
+      <entry key="M15" value="54.181051901227136" />
+      <entry key="M30" value="72.03695497664839" />
+      <entry key="H1" value="87.06662584268041" />
+      <entry key="H2" value="99.14969351180996" />
+      <entry key="H4" value="110.44127006991177" />
+      <entry key="D1" value="133.62377249448465" />
+      <entry key="W1" value="148.1415329368886" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -153,39 +153,39 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
-    &quot;js.debugger.nextJs.config.created.server&quot;: &quot;true&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/ELAD DAUDET/Documents/projects/misvor_site&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\ELAD DAUDET\\Documents\\projects\\misvor_site\\node_modules\\typescript\\lib&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "js.debugger.nextJs.config.created.client": "true",
+    "js.debugger.nextJs.config.created.server": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/ELAD DAUDET/Documents/projects/misvor_site",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\WebStorm 2026.2.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;GitStage.ChangesTree.GroupingKeys&quot;: [
-      &quot;directory&quot;,
-      &quot;module&quot;,
-      &quot;repository&quot;
+  "keyToStringList": {
+    "GitStage.ChangesTree.GroupingKeys": [
+      "directory",
+      "module",
+      "repository"
     ]
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\ELAD DAUDET\Documents\projects\misvor_site" />
@@ -229,7 +229,7 @@
       <workItem from="1795297819282" duration="2064000" />
       <workItem from="1795584782396" duration="1518000" />
       <workItem from="1795788552693" duration="3247000" />
-      <workItem from="1796228841032" duration="958000" />
+      <workItem from="1796228841032" duration="4991000" />
     </task>
     <task id="LOCAL-00001" summary="second commit">
       <option name="closed" value="true" />

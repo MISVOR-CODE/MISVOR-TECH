@@ -1,5 +1,7 @@
 # MISVOR rebrand and multi-page build
 
+- Typography: the whole site now uses Playfair Display 600 for headings and display titles (Bodoni Moda and the hero-only Tinos are gone), with Jost kept for body text. Big titles were scaled down a notch because Playfair is wider. The 3D canvas labels now use the same face through the `displayFont` helper in `components/fx/kit.ts`, and the hero eyebrow keeps its letter spacing again.
+
 - Bug fixes: unknown URLs such as /en/typo now show the branded 404 (new catch-all `app/[locale]/[...rest]/page.tsx`, before they got Next's plain default page). The contact form now falls back to `site.email` when `CONTACT_TO_EMAIL` is empty, as lib/site.ts always said it would (it used to answer "not configured"), with tests. The desktop menu dropdowns now also open with the keyboard (focus) and close with Escape. One lint warning in industry.ts cleaned up, DEPLOYMENT.md title renamed.
 
 - MISVOR AI consultation: the "Talk to MISVOR AI" button now links to the separate `misvor-ai` project (Cloudflare Pages), passing the visitor's language as `?lang=`. The talking robot, its Gemini route and the three r128 dependency live in that project, so this site no longer needs `GEMINI_API_KEY` and keeps the microphone blocked. Set `NEXT_PUBLIC_ROBOT_URL` to its address (`robotHref` in lib/site.ts).

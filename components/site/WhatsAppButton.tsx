@@ -8,6 +8,7 @@ import { site } from "@/lib/site";
 const WHATSAPP_NUMBER = site.whatsapp; // set it in lib/site.ts
 
 const DRAG_THRESHOLD_PX = 6;
+const BUTTON_SIZE_PX = 60;
 
 export function WhatsAppButton() {
   const t = useTranslations("whatsapp");
@@ -22,12 +23,13 @@ export function WhatsAppButton() {
     originY: 0
   });
 
-  // Position is stored as distance from bottom-right so it stays put on resize.
-  const [position, setPosition] = useState({ right: 20, bottom: 96 });
+  // Position is stored as distance from bottom-right so it stays put on resize. It starts in the
+  // bottom right corner of the page, and the visitor can drag it elsewhere.
+  const [position, setPosition] = useState({ right: 16, bottom: 16 });
 
   useEffect(() => {
     function clampToViewport(right: number, bottom: number) {
-      const size = 56;
+      const size = BUTTON_SIZE_PX;
       const maxRight = window.innerWidth - size - 8;
       const maxBottom = window.innerHeight - size - 8;
       return {
@@ -101,18 +103,25 @@ export function WhatsAppButton() {
       aria-label={t("ariaLabel")}
       onPointerDown={handlePointerDown}
       onClick={handleClick}
-      style={{ right: position.right, bottom: position.bottom }}
-      className="fixed z-50 flex h-14 w-14 touch-none select-none items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_0_0_3px_#08121f,0_0_0_4px_#c39a4b,0_12px_28px_-8px_rgba(0,0,0,0.7)] transition-transform active:scale-95"
+      style={{
+        right: `calc(${position.right}px + env(safe-area-inset-right, 0px))`,
+        bottom: `calc(${position.bottom}px + env(safe-area-inset-bottom, 0px))`
+      }}
+      className="wa-btn fixed z-50 flex h-[60px] w-[60px] touch-none select-none items-center justify-center rounded-full drop-shadow-[0_10px_16px_rgba(0,0,0,0.65)] transition-transform hover:scale-105 active:scale-95"
     >
-      <WhatsAppIcon />
+      {/* Two slow gold rings swell out from the badge every few seconds to catch the eye. */}
+      <span className="wa-ring pointer-events-none absolute inset-0 rounded-full" aria-hidden />
+      <span className="wa-ring wa-ring-2 pointer-events-none absolute inset-0 rounded-full" aria-hidden />
+      {/* The gold and green badge carries its own rim, so the link needs no background or ring. */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/icons/whatsapp-gold.webp"
+        alt=""
+        width={60}
+        height={60}
+        draggable={false}
+        className="wa-logo pointer-events-none relative h-full w-full select-none"
+      />
     </a>
-  );
-}
-
-function WhatsAppIcon() {
-  return (
-    <svg width="28" height="28" viewBox="0 0 32 32" fill="currentColor" aria-hidden>
-      <path d="M16.004 3C9.377 3 4 8.373 4 15c0 2.348.687 4.535 1.87 6.373L4 29l7.83-1.84A11.94 11.94 0 0 0 16.004 27C22.63 27 28 21.627 28 15S22.63 3 16.004 3Zm0 21.75a9.7 9.7 0 0 1-4.95-1.36l-.355-.21-4.646 1.092 1.117-4.53-.232-.37A9.72 9.72 0 1 1 25.72 15c0 5.376-4.373 9.75-9.716 9.75Zm5.34-7.297c-.293-.147-1.734-.856-2.003-.954-.269-.098-.464-.147-.66.147-.195.293-.756.954-.927 1.15-.171.196-.342.22-.635.073-.293-.147-1.237-.456-2.357-1.454-.871-.777-1.46-1.737-1.63-2.03-.171-.293-.018-.451.129-.598.132-.132.293-.343.44-.514.147-.171.196-.293.293-.489.098-.196.049-.367-.024-.514-.073-.147-.66-1.59-.905-2.177-.238-.572-.48-.494-.66-.503l-.562-.01c-.196 0-.514.073-.783.367-.269.293-1.026 1.003-1.026 2.446 0 1.443 1.05 2.837 1.196 3.032.147.196 2.066 3.155 5.007 4.425.7.302 1.246.483 1.672.618.702.223 1.34.192 1.845.117.563-.084 1.734-.708 1.978-1.392.244-.685.244-1.271.171-1.393-.073-.122-.269-.196-.562-.343Z" />
-    </svg>
   );
 }

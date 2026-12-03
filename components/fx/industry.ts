@@ -1,5 +1,5 @@
 import * as THREE from "three";
-import { BRASS, BRASS_DEEP, BRASS_HI, NAVY, SKY, deg, emissive, gearGeometry, halo, lines, metal, sheetTexture, type Built, type Ctx } from "./kit";
+import { BRASS, BRASS_DEEP, BRASS_HI, NAVY, SKY, deg, displayFont, emissive, gearGeometry, halo, lines, metal, sheetTexture, type Built, type Ctx } from "./kit";
 
 // The armillary sphere (home hero) and one scene for each industry page.
 // Same framing rule as scenes.ts: every scene reports the radius of a sphere that contains it.
@@ -64,7 +64,7 @@ function limbTexture(inner: number, outer: number) {
     g.lineTo(mid + Math.cos(a) * r2, mid + Math.sin(a) * r2);
     g.stroke();
   }
-  g.font = '600 42px "Bodoni Moda", Georgia, serif';
+  g.font = displayFont(600, 42);
   g.textAlign = "center";
   g.textBaseline = "middle";
   for (let d = 0; d < 360; d += 30) {

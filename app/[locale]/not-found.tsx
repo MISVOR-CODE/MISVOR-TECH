@@ -13,7 +13,7 @@ export default async function NotFound() {
   return (
     <div className="surface-night lattice -mt-16 flex min-h-[80vh] flex-col items-center justify-center px-4 text-center lg:-mt-20">
       <p className="eyebrow">404</p>
-      <h1 className="mt-5 text-4xl font-medium text-[#f6edd6] sm:text-5xl">{copy.title}</h1>
+      <h1 className="mt-5 text-3xl font-medium text-[#f6edd6] sm:text-4xl">{copy.title}</h1>
       <p className="mt-3 max-w-md text-[#d9ceb4]">{copy.body}</p>
       <Link href="/" className="btn-brass mt-8">
         {copy.cta}

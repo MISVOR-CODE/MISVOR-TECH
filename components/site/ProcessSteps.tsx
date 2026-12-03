@@ -9,7 +9,7 @@ export function ProcessSteps({ id }: { id?: string }) {
     <section id={id} className="surface-night lattice overflow-hidden px-4 py-16 sm:px-6 lg:py-24">
       <Shafts shafts={[{ x: "30%", w: "30%", r: "-6deg", a: "0.2", d: "17s" }]} />
       <div className="relative mx-auto max-w-7xl">
-        <h2 className="max-w-3xl text-3xl font-medium leading-tight text-[#f6edd6] sm:text-5xl">{t("heading")}</h2>
+        <h2 className="max-w-3xl text-3xl font-medium leading-tight text-[#f6edd6] sm:text-[2.6rem]">{t("heading")}</h2>
         <div className="rule-double mt-6 w-24" />
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#d9ceb4] sm:text-lg">{t("intro")}</p>
 

@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
+import { displayFont } from "./kit";
 
 function faceTexture() {
   const S = 1024;
@@ -44,7 +45,7 @@ function faceTexture() {
 
   const text = "MISVOR  \u2022  AI AND AUTOMATION  \u2022  WORLDWIDE  \u2022  ";
   g.fillStyle = "#3a2608";
-  g.font = '600 62px "Bodoni Moda", Georgia, serif';
+  g.font = displayFont(600, 62);
   g.textAlign = "center";
   g.textBaseline = "middle";
   const step = (Math.PI * 2) / text.length;
@@ -57,7 +58,7 @@ function faceTexture() {
     g.restore();
   }
 
-  g.font = '700 128px "Bodoni Moda", Georgia, serif';
+  g.font = displayFont(700, 128);
   g.fillStyle = "#3a2608";
   g.fillText("MISVOR", S / 2, S / 2 - 6);
   g.fillStyle = "rgba(255,240,200,0.5)";

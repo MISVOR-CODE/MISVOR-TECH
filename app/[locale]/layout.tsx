@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Bodoni_Moda, Jost } from "next/font/google";
+import { Jost, Playfair_Display } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
@@ -11,12 +11,12 @@ import { ParentBar } from "@/components/site/ParentBar";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import "../globals.css";
 
-// Bodoni Moda for headings (a high-contrast didone, the face of old banknotes and
-// stationery), Jost for text (a geometric sans from the 1920s). Both are variable fonts.
-const bodoni = Bodoni_Moda({
-  variable: "--font-bodoni",
+// Playfair Display for headings (a sturdy high-contrast serif with a luxurious feel that stays
+// readable on phones and over video), Jost for text (a geometric sans from the 1920s).
+// Both are variable fonts, so every weight costs nothing extra.
+const playfair = Playfair_Display({
+  variable: "--font-playfair",
   subsets: ["latin", "latin-ext"],
-  axes: ["opsz"],
   style: ["normal", "italic"]
 });
 
@@ -70,7 +70,7 @@ export default async function LocaleLayout({
   setRequestLocale(locale as Locale);
 
   return (
-    <html lang={locale} className={`${bodoni.variable} ${jost.variable}`} suppressHydrationWarning>
+    <html lang={locale} className={`${playfair.variable} ${jost.variable}`} suppressHydrationWarning>
       <head>
         {/* Marks the page as script-enabled and skips the intro loader on repeat visits. */}
         <script

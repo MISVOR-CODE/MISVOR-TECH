@@ -21,7 +21,7 @@ export function MisvorAi() {
       />
       <div className="relative z-10 mx-auto max-w-3xl text-center">
         <p className="eyebrow justify-center">{t("eyebrow")}</p>
-        <h2 className="mt-5 text-3xl font-medium leading-tight text-[#f6edd6] sm:text-5xl">{t("title")}</h2>
+        <h2 className="mt-5 text-3xl font-medium leading-tight text-[#f6edd6] sm:text-[2.6rem]">{t("title")}</h2>
         <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-[#d9ceb4] sm:text-lg">{t("body")}</p>
         <ul className="mt-6 flex flex-wrap justify-center gap-2.5">
           {prompts.map((p) => (

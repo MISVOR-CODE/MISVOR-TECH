@@ -47,7 +47,7 @@
   --color-ink: var(--ink);
   --color-surface: var(--surface);
   --font-sans: var(--font-jost), system-ui, sans-serif;
-  --font-display: var(--font-bodoni), "Didot", Georgia, serif;
+  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
   --radius-xl: 0.5rem;
   --radius-2xl: 0.75rem;
 }
@@ -70,9 +70,17 @@ body {
 h1,
 h2,
 h3 {
-  font-family: var(--font-bodoni), "Didot", Georgia, serif;
-  font-optical-sizing: auto;
+  font-family: var(--font-playfair), Georgia, "Times New Roman", serif;
+  font-weight: 600;
   letter-spacing: -0.01em;
+}
+
+/* Every display title that is not a heading element (card titles, quotes) matches the headings */
+.font-display {
+  font-weight: 600;
+}
+.font-display.italic {
+  font-weight: 500;
 }
 
 ::selection {
@@ -836,5 +844,133 @@ html.seen .loader {
 @media (prefers-reduced-motion: reduce) {
   .loader {
     display: none;
+  }
+}
+
+/* Floating WhatsApp button. Every 5.5 seconds the badge swells a little and two thin gold rings
+   drift outward and fade, then it rests. The first pulse waits 3 seconds so it does not compete
+   with the intro. Hovering calms it down. */
+.wa-ring {
+  border: 1.5px solid rgba(232, 190, 90, 0.85);
+  box-shadow: 0 0 14px rgba(232, 190, 90, 0.45);
+  opacity: 0;
+  animation: wa-ring 5.5s ease-out 3s infinite;
+}
+.wa-ring-2 {
+  animation-delay: 3.45s;
+  border-width: 1px;
+}
+.wa-logo {
+  animation: wa-breathe 5.5s ease-in-out 3s infinite;
+}
+.wa-btn:hover .wa-ring {
+  animation: none;
+}
+.wa-btn:hover .wa-logo {
+  animation: none;
+}
+@keyframes wa-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0;
+  }
+  4% {
+    opacity: 0.7;
+  }
+  30%,
+  100% {
+    transform: scale(1.75);
+    opacity: 0;
+  }
+}
+@keyframes wa-breathe {
+  0%,
+  28%,
+  100% {
+    transform: scale(1);
+  }
+  10% {
+    transform: scale(1.07);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wa-ring {
+    display: none;
+  }
+  .wa-logo {
+    animation: none;
+  }
+}
+
+/* ───────── Readable hero text on small screens ─────────
+   On phones and tablets the copy stacks under the 3D object and over the video, so it needs help:
+   the object fades out before the text begins, a dark veil sits behind the text block, and the
+   lines carry a soft shadow. Desktop keeps its side-by-side layout and is left alone. */
+
+.hero-copy {
+  font-family: var(--font-playfair), Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  text-shadow:
+    0 1px 2px rgb(5 10 18 / 0.9),
+    0 0 18px rgb(5 10 18 / 0.8),
+    0 0 40px rgb(5 10 18 / 0.55);
+}
+
+.hero-veil,
+.hero-veil-sm {
+  position: relative;
+}
+.hero-veil > *,
+.hero-veil-sm > * {
+  position: relative;
+}
+.hero-veil::before,
+.hero-veil-sm::before {
+  content: none;
+  position: absolute;
+  inset: -5rem -1.5rem -2rem;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 0, rgb(5 10 18 / 0.8) 5rem, rgb(5 10 18 / 0.88) 100%);
+}
+
+@media (max-width: 1023px) {
+  .hero-veil::before {
+    content: "";
+  }
+  .hero-orb {
+    -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 96%);
+    mask-image: linear-gradient(180deg, #000 55%, transparent 96%);
+  }
+}
+@media (max-width: 639px) {
+  .hero-veil-sm::before {
+    content: "";
+  }
+}
+
+/* Hero titles and the small gold label are full 600. The paragraph stays a touch lighter. */
+h1.hero-copy,
+.eyebrow.hero-copy {
+  font-weight: 600;
+}
+
+/* The WhatsApp badge glides up into the bottom right corner as the page loads. On the first visit
+   it waits for the intro loader, so it arrives right after the loader lifts. */
+.wa-btn {
+  animation: wa-enter 0.7s var(--ease, ease-out) calc(0.35s + var(--intro, 0s)) backwards;
+}
+@keyframes wa-enter {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wa-btn {
+    animation: none;
   }
 }

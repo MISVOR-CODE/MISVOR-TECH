@@ -24,22 +24,22 @@ export function HomeHero() {
       <div className="hero-scrim" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-night to-transparent" />
 
-      <div className="absolute inset-x-0 top-24 h-[420px] opacity-35 sm:top-20 sm:h-[520px] sm:opacity-60 lg:inset-x-auto lg:right-[2%] lg:top-20 lg:h-[680px] lg:w-[680px] lg:opacity-100">
+      <div className="hero-orb absolute inset-x-0 top-20 h-[320px] opacity-80 sm:h-[400px] lg:inset-x-auto lg:right-[2%] lg:top-20 lg:h-[680px] lg:w-[680px] lg:opacity-100">
         <Scene3D kind="armillary" className="h-full w-full" />
       </div>
 
-      <div className="pointer-events-none relative flex flex-1 flex-col justify-end px-4 pb-8 pt-36 sm:px-6 lg:pb-12">
-        <div className="mx-auto w-full max-w-7xl">
-          <p className="eyebrow rise pointer-events-auto" style={delay("0.05s")}>
+      <div className="pointer-events-none relative flex flex-1 flex-col justify-end px-4 pb-8 pt-[22rem] sm:px-6 sm:pt-[27rem] lg:pb-12 lg:pt-36">
+        <div className="hero-veil mx-auto w-full max-w-7xl">
+          <p className="eyebrow hero-copy rise pointer-events-auto" style={delay("0.05s")}>
             {t("eyebrow")}
           </p>
           <h1
-            className="rise pointer-events-auto mt-6 max-w-xl text-[2.7rem] font-medium leading-[1.02] text-[#f6edd6] sm:max-w-2xl sm:text-6xl lg:max-w-[41rem] lg:text-[4.8rem]"
+            className="hero-copy rise pointer-events-auto mt-6 max-w-xl text-[2.35rem] font-medium leading-[1.08] text-[#f6ecd5] sm:max-w-2xl sm:text-5xl lg:max-w-[46rem] lg:text-[4rem]"
             style={delay("0.2s")}
           >
             {t("headline")}
           </h1>
-          <p className="rise pointer-events-auto mt-6 max-w-lg text-base leading-relaxed text-[#d9ceb4] sm:text-lg" style={delay("0.45s")}>
+          <p className="hero-copy rise pointer-events-auto mt-6 max-w-lg leading-relaxed text-[#d9ceb4] text-lg sm:text-xl" style={delay("0.45s")}>
             {t("lead")}
           </p>
           <div className="rise pointer-events-auto mt-8 flex flex-wrap gap-3" style={delay("0.65s")}>
@@ -61,7 +61,7 @@ export function HomeHero() {
                       <ServiceIcon name={s.icon} className="h-6 w-6" />
                     </span>
                     <span className="z1 text-left leading-tight">
-                      <span className="block font-display text-xl text-[#f6edd6]">{tSol(`${key}.title`)}</span>
+                      <span className="block font-display text-xl text-[#f6ecd5]">{tSol(`${key}.title`)}</span>
                       <span className="mt-0.5 block text-sm text-[#cdbf9f]">{t(`card.${key}`)}</span>
                     </span>
                   </Link>
