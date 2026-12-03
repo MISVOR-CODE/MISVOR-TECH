@@ -2,6 +2,7 @@ import * as THREE from "three";
 import { cities } from "@/lib/site";
 import { BRASS, BRASS_DEEP, BRASS_HI, NAVY, SKY, deg, emissive, halo, lines, metal, sheetTexture, gearGeometry, type Built, type Ctx, type SceneKind } from "./kit";
 import { buildArmillary, buildBag, buildBook, buildBriefcase, buildCap, buildContainers, buildHelix, buildScales, buildTurbine } from "./industry";
+import { buildBrowser, buildRack } from "./software";
 
 export { disposeTree, makeGlow, type SceneKind, type Built } from "./kit";
 
@@ -549,5 +550,9 @@ export function buildScene(kind: SceneKind, ctx: Ctx): Built {
       return buildTurbine(ctx);
     case "briefcase":
       return buildBriefcase(ctx);
+    case "browser":
+      return buildBrowser(ctx);
+    case "rack":
+      return buildRack(ctx);
   }
 }

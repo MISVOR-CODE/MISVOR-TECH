@@ -7,15 +7,17 @@ import { Shafts } from "@/components/fx/Shafts";
 import { Scene3D } from "@/components/fx/Scene";
 import type { SceneKind } from "@/components/fx/scenes";
 
-const items: { key: "agents" | "workflows" | "data"; scene: SceneKind; href: string }[] = [
+const items: { key: "agents" | "workflows" | "apps" | "systems" | "data"; scene: SceneKind; href: string }[] = [
   { key: "agents", scene: "neural", href: "/solutions/ai-agents" },
   { key: "workflows", scene: "gears", href: "/solutions/workflow-automation" },
+  { key: "apps", scene: "browser", href: "/solutions/apps-websites" },
+  { key: "systems", scene: "rack", href: "/solutions/enterprise-maintenance" },
   { key: "data", scene: "bars", href: "/solutions/data-analytics" }
 ];
 
 const SECONDS = 8;
 
-// One stage for three stories. A tab row sits under the text, and the active tab fills like a
+// One stage for five stories. A tab row sits under the text, and the active tab fills like a
 // progress bar. When it is full, the next story takes over: the old text lifts away, the 3D
 // object cross-fades and shrinks out, and the new text rises in line by line. Hovering or
 // focusing pauses it, scrolling away pauses it, and reduced motion turns autoplay off.
@@ -77,7 +79,7 @@ export function FeatureShowcase() {
             ))}
           </div>
 
-          <div role="tablist" aria-label={t("tabsLabel")} className="mt-8 grid max-w-xl grid-cols-3 gap-3">
+          <div role="tablist" aria-label={t("tabsLabel")} className="mt-8 grid max-w-xl grid-cols-3 gap-3 sm:grid-cols-5">
             {items.map((it, i) => (
               <button
                 key={it.key}

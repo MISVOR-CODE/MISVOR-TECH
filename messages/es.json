@@ -26,12 +26,12 @@
   },
   "footer": {
     "companyHeading": "MISVOR",
-    "tagline": "IA y automatización para todos los sectores",
+    "tagline": "IA, software y automatización para todos los sectores",
     "internalAccess": "Acceso interno",
     "location": "Valencia, España",
     "solutionsHeading": "Soluciones",
     "industriesHeading": "Sectores",
-    "blurb": "Diseñamos, construimos y operamos los agentes y flujos que quitan trabajo repetitivo a tu equipo.",
+    "blurb": "Construimos y operamos los agentes, flujos, aplicaciones y sitios web que quitan trabajo a tu equipo, y mantenemos tus sistemas actualizados y seguros.",
     "languages": "English · Français · Español"
   },
   "legal": {
@@ -42,15 +42,17 @@
   },
   "hero": {
     "headline": "Automatizamos el trabajo de todos los sectores",
-    "lead": "MISVOR diseña, construye y opera agentes de IA y flujos de automatización para empresas de cualquier sector. El trabajo repetitivo sale de tu equipo y pasa a sistemas que son tuyos.",
+    "lead": "MISVOR construye agentes de IA, flujos de automatización y aplicaciones y sitios web con IA, y después los depura, prueba, despliega, actualiza, mantiene y protege junto con tus sistemas empresariales. El trabajo repetitivo sale de tu equipo y pasa a sistemas que son tuyos.",
     "primary": "Iniciar un proyecto",
     "secondary": "Explorar soluciones",
-    "eyebrow": "IA y automatización, en todo el mundo",
+    "eyebrow": "IA, software y automatización, en todo el mundo",
     "card": {
       "aiAgents": "Asistentes que actúan",
       "workflowAutomation": "Procesos en piloto automático",
       "documentIntelligence": "Leer, clasificar, archivar",
-      "dataAnalytics": "Cifras claras y al día"
+      "dataAnalytics": "Cifras claras y al día",
+      "appsWebsites": "Apps y webs bien hechas",
+      "systemsMaintenance": "Siempre en marcha y a salvo"
     }
   },
   "news": {
@@ -73,7 +75,7 @@
     "quote": "Iniciar un proyecto"
   },
   "whatsapp": {
-    "message": "Hola MISVOR, me gustaría hablar sobre cómo automatizar un proceso.",
+    "message": "Hola MISVOR, me gustaría hablar de un proyecto.",
     "ariaLabel": "Contactar por WhatsApp"
   },
   "search": {
@@ -108,12 +110,12 @@
     "emailNote": "Las preferencias de correo se gestionan desde tu cuenta tras iniciar sesión."
   },
   "meta": {
-    "title": "MISVOR | IA y automatización para todos los sectores",
-    "description": "MISVOR diseña, construye y opera agentes de IA y flujos de automatización para empresas de cualquier sector. Desde Valencia, para todo el mundo."
+    "title": "MISVOR | IA, software y automatización para todos los sectores",
+    "description": "MISVOR construye agentes de IA, flujos de automatización y aplicaciones y sitios web con IA, y los prueba, despliega, actualiza, mantiene y protege para empresas de cualquier sector. Desde Valencia, para todo el mundo."
   },
   "capabilities": {
-    "heading": "Un solo socio para cada capa de la automatización",
-    "intro": "Desde el agente que atiende a un cliente hasta el pipeline que lo mantiene en marcha, construimos y operamos todo el conjunto.",
+    "heading": "Un solo socio, de la primera versión al cuidado a largo plazo",
+    "intro": "Construimos agentes de IA, automatizaciones, aplicaciones y sitios web, y los probamos, desplegamos, actualizamos, mantenemos y protegemos, junto con los sistemas empresariales que ya utilizas.",
     "learnMore": "Saber más"
   },
   "features": {
@@ -135,7 +137,19 @@
       "body": "Pipelines de datos limpios y paneles convierten hojas de cálculo dispersas en una única fuente de verdad, con previsiones cuando los datos las respaldan.",
       "cta": "Explorar datos y analítica"
     },
-    "tabsLabel": "Capacidades destacadas"
+    "tabsLabel": "Capacidades destacadas",
+    "apps": {
+      "eyebrow": "Aplicaciones y sitios web con IA",
+      "title": "Aplicaciones y sitios web que funcionan y siguen funcionando",
+      "body": "Construimos aplicaciones y sitios web con IA, encontramos y arreglamos lo que falla, probamos cada versión y actualizamos el código antiguo, para que tu software se publique con seguridad y siga al día.",
+      "cta": "Descubre aplicaciones y sitios web"
+    },
+    "systems": {
+      "eyebrow": "Mantenimiento y seguridad",
+      "title": "Tus sistemas, siempre en marcha y a salvo",
+      "body": "Monitorizamos, parcheamos, hacemos copias de seguridad, actualizamos y protegemos los sistemas empresariales sobre los que funciona tu negocio, para detectar los problemas a tiempo y que nada dependa de la memoria de una sola persona.",
+      "cta": "Ver mantenimiento y soporte"
+    }
   },
   "industriesSection": {
     "heading": "Todos los sectores tienen trabajo que merece automatizarse",
@@ -149,16 +163,16 @@
       "body": "Mapeamos tu proceso, tus herramientas y tus límites, y elegimos el trabajo que se amortiza primero."
     },
     "prototype": {
-      "title": "Prototipar",
-      "body": "Una versión funcional con datos reales, a tiempo de cambiar el rumbo."
+      "title": "Construir y probar",
+      "body": "Una versión funcional con datos reales y pruebas automáticas, a tiempo de cambiar el rumbo."
     },
     "deploy": {
       "title": "Desplegar",
-      "body": "Lo ponemos en tu nube o en la nuestra, con seguridad, control de accesos y monitorización integrados."
+      "body": "Desplegamos en tu nube o en la nuestra, con seguridad, control de accesos y monitorización integrados, y actualizamos de la misma forma más adelante."
     },
     "operate": {
-      "title": "Operar",
-      "body": "Vigilamos, ajustamos y ampliamos el sistema a medida que tu negocio cambia."
+      "title": "Mantener y proteger",
+      "body": "Monitorizamos, depuramos, parcheamos, actualizamos y protegemos el sistema a medida que tu negocio cambia."
     }
   },
   "stack": {
@@ -166,7 +180,7 @@
   },
   "cta": {
     "heading": "Cuéntanos qué frena a tu equipo",
-    "body": "Describe un proceso que desearías que funcionara solo. Respondemos con un plan, no con un discurso comercial.",
+    "body": "Describe un proceso que desearías que funcionara solo, o una aplicación, un sitio web o un sistema que haya que construir, arreglar o proteger. Respondemos con un plan, no con un discurso comercial.",
     "primary": "Iniciar un proyecto",
     "secondary": "Ver planes"
   },
@@ -188,14 +202,14 @@
   },
   "solutionsPage": {
     "eyebrow": "Soluciones",
-    "title": "IA y automatización, de principio a fin",
-    "lead": "Seis capacidades que se combinan en sistemas que hacen trabajo real para tu negocio.",
+    "title": "IA, software y automatización, de principio a fin",
+    "lead": "Ocho capacidades que se combinan en software y sistemas que hacen un trabajo real para tu negocio.",
     "cta": "Iniciar un proyecto"
   },
   "industriesPage": {
     "eyebrow": "Sectores",
     "title": "Hecho para todos los sectores",
-    "lead": "MISVOR trabaja allí donde las personas repiten pasos que el software puede aprender. Elige tu sector y mira qué automatizamos.",
+    "lead": "MISVOR trabaja allí donde las personas repiten pasos que el software puede aprender, y allí donde hay que construir, arreglar o proteger software. Elige tu sector para ver cómo ayudamos.",
     "cta": "Iniciar un proyecto"
   },
   "cities": {
@@ -300,8 +314,8 @@
     "securityCompliance": {
       "title": "Seguridad y cumplimiento",
       "short": "Control de accesos, protección y trazas de auditoría desde el primer día.",
-      "lead": "Automatización que satisface a tu equipo de seguridad y a tus reguladores.",
-      "overview": "Toda automatización toca datos, así que la seguridad debe formar parte del diseño. Aplicamos accesos de mínimo privilegio, autenticación fuerte, cifrado y pruebas desde el principio, y preparamos las evidencias que necesitas para auditorías de tipo RGPD e ISO 27001.",
+      "lead": "Seguridad para tu automatización y tus sistemas empresariales, pensada para satisfacer a tu equipo de seguridad y a los reguladores.",
+      "overview": "Toda automatización toca datos, así que la seguridad debe formar parte del diseño. Aplicamos accesos de mínimo privilegio, autenticación fuerte, cifrado y pruebas desde el principio, y preparamos las evidencias que necesitas para auditorías de tipo RGPD e ISO 27001. El mismo enfoque protege los sistemas empresariales que ya utilizas.",
       "build": [
         "Gestión de identidades y accesos con mínimo privilegio y MFA",
         "Pruebas de seguridad y análisis de código en tus pipelines",
@@ -314,6 +328,42 @@
         "Seguimos probando e informando para que el cumplimiento esté siempre al día."
       ],
       "outcome": "Automatización que tu equipo de seguridad puede aprobar y tus auditores pueden rastrear."
+    },
+    "appsWebsites": {
+      "title": "Aplicaciones y sitios web con IA",
+      "short": "Aplicaciones y sitios web con IA integrada, construidos, probados y desplegados, y después mantenidos al día.",
+      "lead": "Construimos aplicaciones y sitios web con IA, encontramos y arreglamos lo que falla, probamos todo antes del lanzamiento y actualizamos lo que ya tienes.",
+      "overview": "El software nunca está terminado. Creamos aplicaciones y sitios web nuevos con IA donde aporta valor, depuramos los que se comportan mal y actualizamos código, frameworks y diseños envejecidos sin empezar de cero. Cada cambio se prueba antes de llegar a tus usuarios y cada versión se despliega mediante un pipeline que puedes ver.",
+      "build": [
+        "Aplicaciones y sitios web nuevos, con funciones de IA como asistentes, búsqueda y recomendaciones",
+        "Depuración y mejoras de rendimiento para aplicaciones y sitios lentos, con errores o inestables",
+        "Pruebas automáticas, desde funciones sueltas hasta recorridos completos de usuario, antes de cada versión",
+        "Despliegue y actualizaciones con vuelta atrás, para que las versiones nuevas salgan con seguridad y el código antiguo siga al día"
+      ],
+      "steps": [
+        "Revisamos lo que existe o lo que necesitas, y acordamos cómo es un buen resultado.",
+        "Construimos, arreglamos o actualizamos en pasos pequeños, probando cada uno con casos reales.",
+        "Desplegamos con un pipeline automatizado, vigilamos los problemas y mantenemos el software al día."
+      ],
+      "outcome": "Aplicaciones y sitios web que funcionan, siguen al día y se publican sin sorpresas."
+    },
+    "systemsMaintenance": {
+      "title": "Mantenimiento y sistemas empresariales",
+      "short": "Tus sistemas parcheados, monitorizados, con copias de seguridad y protegidos, los haya construido quien los haya construido.",
+      "lead": "Mantenemos sanos, actualizados y protegidos los sistemas de los que depende tu negocio, incluidos los que no construimos nosotros.",
+      "overview": "Los sistemas empresariales envejecen en silencio. Se acumulan los parches, caducan los certificados, las copias de seguridad no se prueban y una sola persona guarda todo el conocimiento. Nos encargamos del trabajo rutinario de mantenerlos sanos: monitorización, actualizaciones, copias de seguridad, revisión de accesos y reparación de lo que falla. Cuando un sistema se ha quedado pequeño, lo actualizamos en pasos planificados en lugar de dar un salto arriesgado.",
+      "build": [
+        "Monitorización y alertas que detectan los problemas antes que tus usuarios",
+        "Parcheo y actualización periódicos de servidores, bases de datos, frameworks y dependencias",
+        "Copias de seguridad, pruebas de recuperación y planes de continuidad en los que puedes confiar",
+        "Refuerzo de la seguridad, revisión de accesos y análisis de vulnerabilidades, con las correcciones seguidas hasta cerrarlas"
+      ],
+      "steps": [
+        "Auditamos lo que ejecutas hoy: qué es antiguo, frágil, no está documentado o está expuesto.",
+        "Corregimos primero los riesgos urgentes y después montamos monitorización, copias de seguridad y una rutina de parcheo.",
+        "Mantenemos los sistemas mes a mes e informamos sobre su estado, las incidencias y las actualizaciones."
+      ],
+      "outcome": "Sistemas que siguen al día, se recuperan rápido y están protegidos, sin depender de la memoria de una sola persona."
     }
   },
   "industryPages": {
@@ -425,10 +475,10 @@
   "aboutPage": {
     "eyebrow": "Sobre MISVOR",
     "title": "Una empresa de tecnología para cualquier tipo de trabajo",
-    "lead": "MISVOR construye la IA y la automatización que permiten a organizaciones de cualquier sector dedicar su tiempo a lo que importa.",
+    "lead": "MISVOR construye la IA, el software y la automatización que permiten a organizaciones de cualquier sector dedicar su tiempo a lo que importa.",
     "storyTitle": "Por qué existe MISVOR",
     "story1": "Todos los sectores tienen el mismo problema oculto. Personas cualificadas pasan los días en pasos repetitivos, copiando datos entre sistemas, persiguiendo aprobaciones y leyendo los mismos documentos una y otra vez. El software puede encargarse de eso, si se construye alrededor de cómo ocurre realmente el trabajo.",
-    "story2": "MISVOR tiene su sede en Valencia y trabaja con equipos de todo el mundo. Combinamos IA, automatización e ingeniería sólida, para que lo que entregamos sea seguro, esté documentado y listo para que tu equipo se lo apropie.",
+    "story2": "MISVOR tiene su sede en Valencia y trabaja con equipos de todo el mundo. Construimos agentes de IA, automatizaciones, aplicaciones y sitios web, y los probamos, desplegamos, actualizamos, mantenemos y protegemos. Combinamos IA, automatización e ingeniería sólida, para que lo que entregamos sea seguro, esté documentado y listo para que tu equipo lo haga suyo.",
     "founderCta": "Conoce al fundador",
     "whereTitle": "Desde Valencia, para todo el mundo",
     "whereBody": "El fundador ha entregado proyectos desde estas ciudades. Trabajamos en inglés y francés, y también se habla español y japonés.",
@@ -563,7 +613,7 @@
     "pilot": {
       "name": "Piloto",
       "tagline": "Demuéstralo en un proceso",
-      "body": "Un piloto centrado en un solo flujo o agente, desde la definición hasta un prototipo funcional con tus datos.",
+      "body": "Un piloto centrado en un único flujo, agente, aplicación o función de un sitio web, desde la definición hasta un prototipo funcional con tus datos.",
       "includes": [
         "Taller de descubrimiento",
         "Prototipo funcional con datos reales",
@@ -575,7 +625,7 @@
     "build": {
       "name": "Construcción",
       "tagline": "Un sistema en producción",
-      "body": "Un sistema completo de automatización o IA, integrado con tus herramientas, seguro y documentado.",
+      "body": "Una automatización, un sistema de IA, una aplicación o un sitio web completos, integrados con tus herramientas, probados, protegidos y documentados.",
       "includes": [
         "Arquitectura e integraciones",
         "Seguridad y control de accesos",
@@ -586,12 +636,12 @@
     },
     "partner": {
       "name": "Socio",
-      "tagline": "Un equipo de automatización a tu disposición",
-      "body": "Un equipo estable que sigue ampliando y operando tu automatización a medida que tu negocio cambia.",
+      "tagline": "Un equipo tecnológico a tu disposición",
+      "body": "Un equipo estable que mantiene tus automatizaciones, aplicaciones, sitios web y sistemas empresariales actualizados, monitorizados y seguros a medida que tu negocio cambia.",
       "includes": [
         "Hoja de ruta y revisión mensual",
-        "Operación y soporte",
-        "Nuevos flujos en cada ciclo",
+        "Mantenimiento, actualizaciones y seguridad",
+        "Corrección de errores y nuevas funciones en cada ciclo",
         "Respuesta prioritaria"
       ],
       "price": "Cuota mensual"
@@ -613,6 +663,10 @@
       {
         "q": "¿Cuánto dura un piloto?",
         "a": "Depende del proceso, pero buscamos tener un prototipo funcional a tiempo de que lo juzgues con datos reales y cambies de rumbo si hace falta."
+      },
+      {
+        "q": "¿Podéis trabajar con aplicaciones y sistemas que no habéis construido vosotros?",
+        "a": "Sí. Empezamos con una auditoría breve de lo que existe y después lo corregimos, probamos, actualizamos y mantenemos paso a paso."
       }
     ]
   },
@@ -623,7 +677,7 @@
     "items": [
       {
         "q": "¿Qué hace MISVOR?",
-        "a": "Diseñamos, construimos y operamos agentes de IA y flujos de automatización para organizaciones de cualquier sector, junto con el trabajo de nube, datos y seguridad del que dependen."
+        "a": "Construimos y operamos agentes de IA, flujos de automatización y aplicaciones y sitios web con IA. También depuramos, probamos, desplegamos, actualizamos, mantenemos y protegemos el software y los sistemas empresariales de los que dependen las organizaciones, junto con el trabajo de nube y datos que hay detrás."
       },
       {
         "q": "¿Hace falta ser una empresa tecnológica para trabajar con vosotros?",
@@ -647,7 +701,7 @@
       },
       {
         "q": "¿Podéis darnos soporte tras el lanzamiento?",
-        "a": "Sí. Muchos clientes nos mantienen con un plan mensual para monitorizar, ajustar y ampliar lo que construimos."
+        "a": "Sí. Muchos clientes nos mantienen con un plan mensual para mantener, proteger, actualizar y ampliar lo que construimos."
       },
       {
         "q": "¿En qué idiomas trabajáis?",
@@ -656,15 +710,23 @@
       {
         "q": "¿Cómo empezamos?",
         "a": "Envíanos una breve descripción del proceso que quieres mejorar. Respondemos con preguntas y una propuesta de piloto."
+      },
+      {
+        "q": "¿También construís y arregláis aplicaciones y sitios web?",
+        "a": "Sí. Construimos aplicaciones y sitios web con IA, y depuramos, probamos, desplegamos y actualizamos los que ya existen, incluido software que no hemos escrito nosotros."
+      },
+      {
+        "q": "¿Podéis mantener y proteger nuestros sistemas actuales?",
+        "a": "Sí. Monitorizamos, parcheamos, hacemos copias de seguridad, actualizamos y protegemos sistemas empresariales, empezando por una auditoría de lo que ejecutas hoy y de dónde están los riesgos."
       }
     ]
   },
   "contactPage": {
     "eyebrow": "Contacto",
-    "title": "Cuéntanos qué te gustaría automatizar",
+    "title": "Cuéntanos qué te gustaría construir, arreglar o automatizar",
     "lead": "Unas pocas líneas bastan. Respondemos con preguntas y un plan, no con un discurso comercial.",
     "formTitle": "Envíanos un mensaje",
-    "formIntro": "Describe el proceso, las herramientas implicadas y cómo sería un buen resultado.",
+    "formIntro": "Describe el proceso, la aplicación o el sistema, las herramientas implicadas y cómo sería un buen resultado.",
     "name": "Nombre",
     "email": "Correo electrónico",
     "company": "Empresa",
@@ -680,7 +742,7 @@
     "error": "No hemos podido enviar tu mensaje. Escríbenos directamente por correo o inténtalo más tarde.",
     "emailLabel": "Correo",
     "whatsappValue": "Escríbenos por chat",
-    "whatsappMessage": "Hola MISVOR, me gustaría hablar sobre cómo automatizar un proceso.",
+    "whatsappMessage": "Hola MISVOR, me gustaría hablar de un proyecto.",
     "locationLabel": "Con sede en",
     "languagesLabel": "Idiomas",
     "languagesValue": "Inglés, francés",
@@ -794,7 +856,7 @@
   "misvorAi": {
     "eyebrow": "MISVOR AI",
     "title": "Saluda a MISVOR AI",
-    "body": "Describe una tarea con palabras sencillas, como reclamar facturas o clasificar correos de clientes, y MISVOR AI te ayuda a convertirla en un agente o en un flujo de trabajo.",
+    "body": "Describe una tarea con tus palabras, como reclamar facturas o clasificar correos de clientes, y MISVOR AI te ayuda a convertirla en un agente, un flujo o una aplicación.",
     "prompts": {
       "p1": "Reclamar facturas impagadas",
       "p2": "Clasificar correos de clientes",

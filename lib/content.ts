@@ -34,6 +34,15 @@ export const solutions: Solution[] = [
     industries: ["professional", "logistics", "manufacturing", "retail"]
   },
   {
+    key: "appsWebsites",
+    slug: "apps-websites",
+    icon: "portal",
+    scene: "browser",
+    beam: "168 140 214",
+    stack: ["Next.js", "React", "TypeScript", "Node.js", "PostgreSQL"],
+    industries: ["retail", "media", "education", "professional"]
+  },
+  {
     key: "documentIntelligence",
     slug: "document-intelligence",
     icon: "documents",
@@ -68,6 +77,15 @@ export const solutions: Solution[] = [
     beam: "128 168 224",
     stack: ["IAM", "MFA", "OWASP ZAP", "SonarQube", "ISO 27001"],
     industries: ["finance", "healthcare", "education", "professional"]
+  },
+  {
+    key: "systemsMaintenance",
+    slug: "enterprise-maintenance",
+    icon: "tools",
+    scene: "rack",
+    beam: "120 200 214",
+    stack: ["Linux", "Docker", "Ansible", "Prometheus", "Grafana"],
+    industries: ["finance", "healthcare", "logistics", "manufacturing"]
   }
 ];
 

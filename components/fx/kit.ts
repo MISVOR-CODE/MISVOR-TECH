@@ -22,7 +22,9 @@ export type SceneKind =
   | "book"
   | "cap"
   | "turbine"
-  | "briefcase";
+  | "briefcase"
+  | "browser"
+  | "rack";
 
 export type Built = {
   root: THREE.Group;

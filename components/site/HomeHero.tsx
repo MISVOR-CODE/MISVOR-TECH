@@ -7,7 +7,7 @@ import { Scene3D } from "@/components/fx/Scene";
 import { ServiceIcon } from "@/components/site/icons";
 import { solutions } from "@/lib/content";
 
-const promo = ["aiAgents", "workflowAutomation", "documentIntelligence", "dataAnalytics"] as const;
+const promo = ["aiAgents", "workflowAutomation", "appsWebsites", "systemsMaintenance"] as const;
 const speeds = ["9s", "11s", "10s", "12s"];
 
 const delay = (s: string) => ({ "--delay": s }) as CSSProperties;

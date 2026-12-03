@@ -46,6 +46,8 @@ export const pageVideos: Record<string, string> = {
   // Solutions
   aiAgents: "/videos/v7.mp4",
   workflowAutomation: "/videos/v8.mp4",
+  appsWebsites: "/videos/v4.mp4", // code on screen
+  systemsMaintenance: "/videos/v3.mp4", // calm monitoring dashboards
   documentIntelligence: "/videos/v9.mp4",
   dataAnalytics: "/videos/v5.mp4",
   cloudDevops: "/videos/v3.mp4",
