@@ -2,7 +2,8 @@
 
 export const site = {
   name: "MISVOR",
-  // The parent site. The MISVOR logo in the header and footer links here.
+  // The parent site. The MISVOR logo in the header and footer links here from the home page only,
+  // and to the home page from every other page (see components/site/LogoLink.tsx).
   mainSite: "https://misvor.com",
   // Where the team is based. Used in the footer and on the contact page.
   location: "Valencia, Spain",

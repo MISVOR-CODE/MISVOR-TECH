@@ -10,7 +10,7 @@ export function StackTicker() {
       <div className="relative">
         <div className="marquee" aria-hidden>
           {items.map((name, i) => (
-            <span key={i} className="mx-3 shrink-0 border border-brass-deep/50 bg-[#f6efdd] px-5 py-2 font-display text-lg text-ink">
+            <span key={i} className="glass-tag mx-3 shrink-0 px-6 py-2 font-display text-lg">
               {name}
             </span>
           ))}

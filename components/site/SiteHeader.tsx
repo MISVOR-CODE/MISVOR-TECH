@@ -6,8 +6,7 @@ import { Link, usePathname } from "@/i18n/navigation";
 import { primaryNav } from "@/lib/navigation";
 import { SearchBar } from "@/components/site/SearchBar";
 import { LanguageSwitcher } from "@/components/site/LanguageSwitcher";
-import { site } from "@/lib/site";
-import { Logo } from "@/components/site/Logo";
+import { LogoLink } from "@/components/site/LogoLink";
 
 // Pages that open on a light background instead of a hero. The glass bar gets a firmer tint there.
 const PLAIN_PAGES = /^\/(articles|search|preferences)(\/|$)/;
@@ -48,6 +47,8 @@ export function SiteHeader() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  const isCurrent = (href: string) => (href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`));
+
   const label = (item: { key: string; labelNs?: string }) => (item.labelNs ? tAll(`${item.labelNs}.${item.key}`) : t(item.key));
 
   return (
@@ -60,14 +61,11 @@ export function SiteHeader() {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:h-20">
           <div className="flex shrink-0 items-center">
             {/* The MISVOR logo goes to the parent site. The TECH label stays on this site. */}
-            <a href={site.mainSite} aria-label="MISVOR main site (misvor.com)" className="flex items-center">
-              <Logo />
-            </a>
-            <span aria-hidden className="mx-3 h-6 w-px bg-brass/70 sm:mx-4" />
+            <LogoLink className="flex items-center" />
             <Link
               href="/"
               aria-label="MISVOR Tech home"
-              className="text-[0.72rem] font-medium tracking-[0.26em] text-[#e9d8a6] uppercase transition hover:text-white sm:text-[0.8rem]"
+              className="ml-2.5 border-l border-brass/50 pl-2.5 text-xs font-normal uppercase tracking-[0.2em] text-[#f1d9a0] transition hover:text-white"
             >
               Tech
             </Link>
@@ -78,7 +76,7 @@ export function SiteHeader() {
               <div className="flex-1">
                 <SearchBar onClose={() => setDesktopSearchOpen(false)} />
               </div>
-              <button aria-label={tHeader("closeMenu")} onClick={() => setDesktopSearchOpen(false)} className="rounded-full p-2 text-[#efe6d0] hover:bg-white/10">
+              <button aria-label={tHeader("closeMenu")} onClick={() => setDesktopSearchOpen(false)} className="flex h-10 w-10 items-center justify-center rounded-full text-[#efe6d0] hover:bg-white/10">
                 <CloseIcon />
               </button>
             </div>
@@ -99,7 +97,8 @@ export function SiteHeader() {
                     href={item.href}
                     aria-haspopup={item.children ? "true" : undefined}
                     aria-expanded={item.children ? openDesktop === item.key : undefined}
-                    className="flex items-center gap-1 whitespace-nowrap px-3 py-2 text-sm font-medium tracking-wide text-[#efe6d0] transition hover:text-brass-hi"
+                    aria-current={isCurrent(item.href) ? "page" : undefined}
+                    className="nav-link flex h-full items-center gap-1 whitespace-nowrap px-3 py-2 text-sm font-medium text-[#efe6d0] transition hover:text-brass-hi"
                   >
                     {t(item.key)}
                     {item.children && <ChevronDown />}
@@ -126,19 +125,14 @@ export function SiteHeader() {
           {!desktopSearchOpen && (
             <div className="hidden items-center gap-2 lg:flex">
               <LanguageSwitcher />
-              <button aria-label={tHeader("search")} onClick={() => setDesktopSearchOpen(true)} className="rounded-full p-2 text-[#efe6d0] hover:bg-white/10">
+              <button aria-label={tHeader("search")} onClick={() => setDesktopSearchOpen(true)} className="flex h-10 w-10 items-center justify-center rounded-full text-[#efe6d0] hover:bg-white/10">
                 <SearchIcon />
               </button>
-              <div className="hidden xl:block">
-                <Link href="/contact" className="btn-brass !px-4 !py-2 text-sm">
-                  {tHeader("quote")}
-                </Link>
-              </div>
             </div>
           )}
 
           <div className="flex items-center gap-2 text-[#efe6d0] lg:hidden">
-            <button aria-label={tHeader("search")} onClick={() => setMobileSearchOpen(true)} className="rounded-full p-2">
+            <button aria-label={tHeader("search")} onClick={() => setMobileSearchOpen(true)} className="flex h-10 w-10 items-center justify-center rounded-full">
               <SearchIcon />
             </button>
             <button aria-label={tHeader("openMenu")} onClick={() => setMobileOpen(true)} className="flex h-10 w-10 items-center justify-center">
@@ -165,9 +159,9 @@ export function SiteHeader() {
       {mobileOpen && (
         <div className="fixed inset-0 z-[60] lg:hidden">
           <div className="absolute inset-0 bg-black/60" onClick={() => setMobileOpen(false)} aria-hidden />
-          <div className="glass-panel absolute inset-y-0 right-0 flex w-[85%] max-w-sm flex-col border-l border-brass/40 text-[#efe6d0] shadow-xl">
-            <div className="flex items-center justify-between border-b border-brass/30 px-4 py-4">
-              <span className="font-display text-xl text-brass-hi">{tHeader("menu")}</span>
+          <div className="glass-panel glass-panel-mobile absolute inset-y-0 right-0 flex w-[85%] max-w-sm flex-col border-l border-brass/40 text-[#efe6d0] shadow-xl">
+            <div className="flex items-center justify-between border-b border-brass/30 px-4 py-3">
+              <span className="font-display text-[22px] text-brass-hi">{tHeader("menu")}</span>
               <div className="flex items-center gap-1">
                 <LanguageSwitcher />
                 <button aria-label={tHeader("closeMenu")} onClick={() => setMobileOpen(false)} className="flex h-9 w-9 items-center justify-center">

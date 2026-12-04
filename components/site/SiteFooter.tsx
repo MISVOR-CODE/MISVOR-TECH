@@ -3,7 +3,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { footerNav, legalNav, socialLinks } from "@/lib/navigation";
 import { NewsletterSection } from "@/components/site/NewsletterSection";
-import { Logo } from "@/components/site/Logo";
+import { LogoLink } from "@/components/site/LogoLink";
 import { site } from "@/lib/site";
 
 export function SiteFooter() {
@@ -19,9 +19,7 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:py-16">
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-5">
           <div className="col-span-2 sm:col-span-3 lg:col-span-2">
-            <a href={site.mainSite} aria-label="MISVOR main site (misvor.com)" className="inline-block">
-              <Logo />
-            </a>
+            <LogoLink className="inline-block" />
             <p className="mt-4 max-w-xs font-display text-lg italic text-brass-hi/90">{tFooter("tagline")}</p>
             <p className="mt-3 max-w-xs text-sm leading-relaxed">{tFooter("blurb")}</p>
           </div>

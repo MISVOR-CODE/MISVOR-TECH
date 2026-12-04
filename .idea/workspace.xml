@@ -18,20 +18,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="612e2a9a-6499-424f-ba53-a9e04e9dcea9" name="Changes" comment="adding packages commit">
-      <change beforePath="$PROJECT_DIR$/CHANGES.md" beforeDir="false" afterPath="$PROJECT_DIR$/CHANGES.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/fx/kit.ts" beforeDir="false" afterPath="$PROJECT_DIR$/components/fx/kit.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/fx/scenes.ts" beforeDir="false" afterPath="$PROJECT_DIR$/components/fx/scenes.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/site/FeatureShowcase.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/site/FeatureShowcase.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/site/HomeHero.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/site/HomeHero.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/site/icons.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/site/icons.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/content.ts" beforeDir="false" afterPath="$PROJECT_DIR$/lib/content.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/media.ts" beforeDir="false" afterPath="$PROJECT_DIR$/lib/media.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/messages/en.json" beforeDir="false" afterPath="$PROJECT_DIR$/messages/en.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/messages/es.json" beforeDir="false" afterPath="$PROJECT_DIR$/messages/es.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/messages/fr.json" beforeDir="false" afterPath="$PROJECT_DIR$/messages/fr.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/public/manifest.json" afterDir="false" />
-    </list>
+    <list default="true" id="612e2a9a-6499-424f-ba53-a9e04e9dcea9" name="Changes" comment="adding packages commit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -62,23 +49,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2405775375468084" />
-      <entry key="MS500" value="2.7011743793895775" />
-      <entry key="S2" value="6.5017816943218945" />
-      <entry key="S5" value="10.03567823654738" />
-      <entry key="S10" value="12.116483942454396" />
-      <entry key="S30" value="14.14518267575637" />
-      <entry key="S60" value="15.55896501998981" />
-      <entry key="M2" value="17.555278296330894" />
-      <entry key="M5" value="20.106802201614176" />
-      <entry key="M10" value="21.39272244090073" />
-      <entry key="M15" value="21.890053686453847" />
-      <entry key="M30" value="22.76955484866694" />
-      <entry key="H1" value="28.741166625863105" />
-      <entry key="H2" value="48.95532653583439" />
-      <entry key="H4" value="79.59323972226828" />
-      <entry key="D1" value="142.54713708906638" />
-      <entry key="W1" value="168.80473614501219" />
+      <entry key="MS100" value="1.4842646285841126" />
+      <entry key="MS500" value="3.409053465445237" />
+      <entry key="S2" value="8.216672380986873" />
+      <entry key="S5" value="15.042451396940756" />
+      <entry key="S10" value="20.49535281932995" />
+      <entry key="S30" value="26.38715404189982" />
+      <entry key="S60" value="29.038966176294533" />
+      <entry key="M2" value="31.71341745920931" />
+      <entry key="M5" value="34.73080458427253" />
+      <entry key="M10" value="36.19501231628543" />
+      <entry key="M15" value="36.755754673674325" />
+      <entry key="M30" value="37.70025334751033" />
+      <entry key="H1" value="43.69943783435643" />
+      <entry key="H2" value="63.922505409156315" />
+      <entry key="H4" value="94.56776869027911" />
+      <entry key="D1" value="157.53978896047406" />
+      <entry key="W1" value="183.80350152846336" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -100,23 +87,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.191459009673652" />
-      <entry key="MS500" value="2.679104447065955" />
-      <entry key="S2" value="6.486340766295673" />
-      <entry key="S5" value="10.024151614567709" />
-      <entry key="S10" value="12.108913225346372" />
-      <entry key="S30" value="14.141978329825092" />
-      <entry key="S60" value="15.557034850909842" />
-      <entry key="M2" value="17.554063499391503" />
-      <entry key="M5" value="20.106187619185274" />
-      <entry key="M10" value="21.392382770891533" />
-      <entry key="M15" value="21.889818891684964" />
-      <entry key="M30" value="22.769429333772358" />
-      <entry key="H1" value="28.741074828732756" />
-      <entry key="H2" value="48.955233519357044" />
-      <entry key="H4" value="79.59315806789232" />
-      <entry key="D1" value="142.5471110318409" />
-      <entry key="W1" value="168.80473160062925" />
+      <entry key="MS100" value="1.4341625801062843" />
+      <entry key="MS500" value="3.3848537532049208" />
+      <entry key="S2" value="8.196836152570723" />
+      <entry key="S5" value="15.023611445864708" />
+      <entry key="S10" value="20.48123261619577" />
+      <entry key="S30" value="26.38064380435082" />
+      <entry key="S60" value="29.03520507417012" />
+      <entry key="M2" value="31.711237669098782" />
+      <entry key="M5" value="34.72978938283943" />
+      <entry key="M10" value="36.19446933717923" />
+      <entry key="M15" value="36.755383607394265" />
+      <entry key="M30" value="37.70005931955586" />
+      <entry key="H1" value="43.69931171093918" />
+      <entry key="H2" value="63.92239522276954" />
+      <entry key="H4" value="94.56767844571678" />
+      <entry key="D1" value="157.5397614685507" />
+      <entry key="W1" value="183.80349677896567" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -208,7 +195,7 @@
       <workItem from="1795584782396" duration="1518000" />
       <workItem from="1795788552693" duration="3247000" />
       <workItem from="1796228841032" duration="7211000" />
-      <workItem from="1796264419788" duration="3088000" />
+      <workItem from="1796264419788" duration="3538000" />
     </task>
     <task id="LOCAL-00001" summary="second commit">
       <option name="closed" value="true" />

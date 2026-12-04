@@ -347,22 +347,199 @@ body::after {
   transform: translateY(-1px);
 }
 
+/* ───────── Liquid glass buttons ─────────
+   Pill-shaped clear glass in the liquid glass style: almost no tint so the page shows through
+   with boosted colour, a soft luminous rim that glows from the inside, light entering at the
+   top-left and bottom-right edges, and a thin turning rim of light on top. A band of light slides
+   across on hover and the button tilts back when pressed. Built for dark navy and gold pages. */
+
+@property --angle-1 {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: -75deg;
+}
+@property --angle-2 {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: -45deg;
+}
+
+.btn-line,
+.glass-chip {
+  --border-width: clamp(1px, 0.0625em, 4px);
+  --glass-time: 400ms;
+  --glass-ease: cubic-bezier(0.25, 1, 0.5, 1);
+  position: relative;
+  isolation: isolate;
+  border-radius: 999px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  /* The body is nearly clear. Two soft pools of light sit on the diagonal, a specular one at the
+     top-left and a caustic one at the bottom-right, over a faint diagonal fill. */
+  --glass-gloss:
+    radial-gradient(ellipse 60% 48% at 24% -4%, rgb(255 255 255 / 0.55), rgb(255 255 255 / 0) 100%),
+    radial-gradient(ellipse 55% 60% at 88% 112%, rgb(255 255 255 / 0.36), rgb(255 255 255 / 0) 100%),
+    linear-gradient(135deg, rgb(255 255 255 / 0.14), rgb(255 255 255 / 0.03) 48%, rgb(255 255 255 / 0.1));
+  background: var(--glass-gloss), rgb(8 18 31 / 0.14);
+  -webkit-backdrop-filter: blur(clamp(2px, 0.3em, 6px)) saturate(1.9) brightness(1.12);
+  backdrop-filter: blur(clamp(2px, 0.3em, 6px)) saturate(1.9) brightness(1.12);
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.45),
+    inset 0 0 0.7em 0.05em rgb(255 255 255 / 0.3),
+    inset 0.18em 0.18em 0.3em -0.08em rgb(255 255 255 / 0.65),
+    inset -0.18em -0.18em 0.3em -0.08em rgb(255 255 255 / 0.4),
+    inset 0 -0.5em 0.8em -0.45em rgb(0 0 0 / 0.2),
+    0 0.25em 0.125em -0.125em rgb(0 0 0 / 0.3),
+    0 0.9em 1.6em -0.9em rgb(0 0 0 / 0.65);
+  transition: all var(--glass-time) var(--glass-ease);
+}
+
 .btn-line {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.8rem 1.6rem;
-  color: var(--brass-hi);
+  border-radius: 2px;
+  padding: 0.85em 1.75em;
+  color: #fff3d6;
   font-weight: 500;
   font-size: 0.95rem;
   letter-spacing: 0.02em;
-  border: 1px solid rgba(195, 154, 75, 0.7);
-  border-radius: 2px;
-  transition: background 0.2s ease, color 0.2s ease;
+  text-shadow: 0 1px 10px rgb(0 0 0 / 0.55);
+}
+
+/* The rim of light: a ring cut out of a conic gradient that turns when you hover */
+.btn-line::after,
+.glass-chip::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: calc(var(--border-width) / -2);
+  border-radius: inherit;
+  padding: var(--border-width);
+  box-sizing: border-box;
+  pointer-events: none;
+  background:
+    conic-gradient(
+      from var(--angle-1) at 50% 50%,
+      rgb(255 246 220 / 0.95),
+      rgb(255 246 220 / 0) 5% 40%,
+      rgb(255 246 220 / 0.95) 50%,
+      rgb(255 246 220 / 0) 60% 95%,
+      rgb(255 246 220 / 0.95)
+    ),
+    linear-gradient(180deg, rgb(255 255 255 / 0.3), rgb(255 255 255 / 0.16));
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  transition:
+    all var(--glass-time) var(--glass-ease),
+    --angle-1 500ms ease;
+}
+
+/* The sheen: a soft band of light that slides across the glass */
+.btn-line::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: calc(var(--border-width) / 2);
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+    var(--angle-2),
+    rgb(255 255 255 / 0) 0%,
+    rgb(255 255 255 / 0.62) 40% 50%,
+    rgb(255 255 255 / 0) 55%
+  );
+  background-size: 200% 200%;
+  background-position: 0% 50%;
+  background-repeat: no-repeat;
+  mix-blend-mode: screen;
+  transition:
+    background-position calc(var(--glass-time) * 1.25) var(--glass-ease),
+    --angle-2 calc(var(--glass-time) * 1.25) var(--glass-ease);
+}
+
+.btn-line:hover,
+.glass-chip:hover {
+  transform: scale(0.975);
+  -webkit-backdrop-filter: blur(1px) saturate(2.1) brightness(1.18);
+  backdrop-filter: blur(1px) saturate(2.1) brightness(1.18);
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.6),
+    inset 0 0 0.9em 0.1em rgb(255 255 255 / 0.4),
+    inset 0.18em 0.18em 0.3em -0.08em rgb(255 255 255 / 0.8),
+    inset -0.18em -0.18em 0.3em -0.08em rgb(255 255 255 / 0.5),
+    inset 0 -0.5em 0.8em -0.45em rgb(0 0 0 / 0.16),
+    0 0.15em 0.05em -0.1em rgb(0 0 0 / 0.35),
+    0 0.7em 1.4em -0.8em rgb(195 154 75 / 0.55);
 }
 .btn-line:hover {
-  background: rgba(195, 154, 75, 0.14);
-  color: #fff3d2;
+  color: #ffffff;
+}
+.btn-line:hover::before {
+  background-position: 25% 50%;
+}
+.btn-line:hover::after,
+.glass-chip:hover::after {
+  --angle-1: -125deg;
+}
+
+/* Pressed: the glass tips back and the light jumps */
+.btn-line:active,
+.glass-chip:active {
+  transform: perspective(500px) rotateX(18deg) scale(0.975);
+}
+.btn-line:active::before {
+  background-position: 50% 15%;
+  --angle-2: -15deg;
+}
+.btn-line:active::after,
+.glass-chip:active::after {
+  --angle-1: -75deg;
+}
+
+/* Touch screens have no hover, so the light stays where it is */
+@media (hover: none) and (pointer: coarse) {
+  .btn-line::before,
+  .btn-line:active::before {
+    --angle-2: -45deg;
+  }
+  .btn-line::after,
+  .btn-line:hover::after,
+  .btn-line:active::after,
+  .glass-chip::after,
+  .glass-chip:hover::after,
+  .glass-chip:active::after {
+    --angle-1: -75deg;
+  }
+}
+
+/* Browsers without backdrop blur get a darker tint instead, so the text stays readable */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .btn-line,
+  .glass-chip {
+    background: var(--glass-gloss), rgb(8 18 31 / 0.78);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn-line,
+  .btn-line::before,
+  .btn-line::after,
+  .glass-chip,
+  .glass-chip::after {
+    transition: none;
+  }
+  .btn-line:hover,
+  .btn-line:active,
+  .glass-chip:hover,
+  .glass-chip:active {
+    transform: none;
+  }
 }
 
 /* ───────── Article body ───────── */
@@ -399,14 +576,49 @@ body::after {
 }
 
 .glass-bar[data-scrolled="true"] {
-  background: rgb(8 18 31 / 0.84);
+  background: rgb(8 18 31 / 0.86);
   box-shadow: 0 18px 40px -26px rgb(0 0 0 / 0.85);
 }
 
 .glass-panel {
-  background: rgb(8 18 31 / 0.95);
+  background: rgb(8 18 31 / 0.96);
   -webkit-backdrop-filter: blur(18px) saturate(1.4);
   backdrop-filter: blur(18px) saturate(1.4);
+}
+.glass-panel-mobile {
+  background: rgb(8 18 31 / 0.97);
+}
+
+/* Desktop menu links: letter spacing 0.02em, and a 1px brass underline that grows from the left on
+   hover and on the current page. It is inset 12px on each side and sits 2px above the bar's bottom. */
+.nav-link {
+  position: relative;
+  letter-spacing: 0.02em;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 2px;
+  height: 1px;
+  background: var(--brass);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+.nav-link:hover::after,
+.nav-link:focus-visible::after,
+.nav-link[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+.nav-link[aria-current="page"] {
+  color: var(--brass-hi);
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-link::after {
+    transition: none;
+  }
 }
 
 /* The line under the menu. Glints of light travel along it and stay on it:
@@ -511,6 +723,66 @@ body::after {
 @keyframes marquee {
   to {
     transform: translateX(-50%);
+  }
+}
+
+/* Deep blue glass tags for the tools strip. Built in layers so they read as polished glass:
+   a dark blue body, a curved highlight across the top half, a pale blue glow along the bottom,
+   a gold inner rim inside a dark outer edge, and a light sweep on hover. */
+.glass-tag {
+  position: relative;
+  isolation: isolate;
+  border-radius: 999px;
+  color: #f6edd6;
+  text-shadow: 0 1px 2px rgb(2 8 18 / 0.7);
+  background: linear-gradient(168deg, rgb(30 66 112) 0%, rgb(11 28 56) 50%, rgb(5 14 30) 100%);
+  box-shadow:
+    inset 0 0 0 1px rgb(241 217 160 / 0.55),
+    inset 0 -0.45em 0.6em -0.25em rgb(110 170 240 / 0.3),
+    inset 0 1px 1px 1px rgb(255 255 255 / 0.18),
+    0 0 0 1px rgb(5 14 30 / 0.6),
+    0 14px 22px -12px rgb(5 14 30 / 0.85),
+    0 3px 5px rgb(5 14 30 / 0.3);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+/* The highlight: a smaller pill of light laid across the top half */
+.glass-tag::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 2px 7% 50% 7%;
+  border-radius: 999px;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.36), rgb(255 255 255 / 0.05));
+}
+/* The sweep: a soft band of light that crosses the tag on hover */
+.glass-tag::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent 38%, rgb(255 255 255 / 0.3) 50%, transparent 62%);
+  background-size: 260% 100%;
+  background-position: 130% 0;
+  background-repeat: no-repeat;
+  transition: background-position 0.9s ease;
+}
+.glass-tag:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.15);
+}
+.glass-tag:hover::after {
+  background-position: -30% 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .glass-tag,
+  .glass-tag::after {
+    transition: none;
+  }
+  .glass-tag:hover {
+    transform: none;
   }
 }
 

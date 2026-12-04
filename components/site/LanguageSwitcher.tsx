@@ -38,9 +38,9 @@ export function LanguageSwitcher() {
         aria-label={t("language")}
         aria-expanded={open}
         onClick={() => setOpen((o) => !o)}
-        className="flex items-center gap-1.5 border border-brass/40 px-2.5 py-1.5 text-sm font-medium text-[#efe6d0] transition hover:border-brass hover:text-brass-hi"
+        className="glass-chip flex h-9 items-center gap-2 pl-3 pr-3.5 text-sm font-semibold tracking-[0.06em] text-[#efe6d0] hover:text-brass-hi"
       >
-        <span aria-hidden>{LOCALE_LABELS[locale].flag}</span>
+        <span aria-hidden className="text-base leading-none">{LOCALE_LABELS[locale].flag}</span>
         <span>{LOCALE_LABELS[locale].short}</span>
       </button>
 
